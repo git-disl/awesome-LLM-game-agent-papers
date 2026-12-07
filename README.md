@@ -20,33 +20,33 @@
 
 ## Browse by Genre
 
-- [`#minecraft` (60)](#minecraft)
-- [`#text-adventure` (135)](#text-adventure)
-- [`#communication` (47)](#communication)
-- [`#competition` (51)](#competition)
-- [`#cooperation` (15)](#cooperation)
-- [`#sim-social` (56)](#sim-social)
-- [`#sim-embodied` (17)](#sim-embodied)
-- [`#sim-other` (1)](#sim-other)
-- [`#crafter` (14)](#crafter)
-- [`#action` (29)](#action)
+- [`#minecraft` (69)](#minecraft)
+- [`#text-adventure` (126)](#text-adventure)
+- [`#communication` (65)](#communication)
+- [`#competition` (73)](#competition)
+- [`#cooperation` (26)](#cooperation)
+- [`#sim-social` (75)](#sim-social)
+- [`#sim-embodied` (18)](#sim-embodied)
+- [`#sim-other` (4)](#sim-other)
+- [`#crafter` (15)](#crafter)
+- [`#action` (31)](#action)
 - [`#video-adventure` (3)](#video-adventure)
-- [`#benchmark` (6)](#benchmark)
-- [`#other` (20)](#other)
+- [`#benchmark` (9)](#benchmark)
+- [`#other` (32)](#other)
 
 ## Browse by Mechanism
 
-- [`#planning` (145)](#planning)
-- [`#memory` (44)](#memory)
-- [`#multi-agent` (78)](#multi-agent)
-- [`#world-model` (18)](#world-model)
-- [`#tool-use` (20)](#tool-use)
-- [`#training` (160)](#training)
-- [`#self-improvement` (34)](#self-improvement)
-- [`#prompting` (28)](#prompting)
-- [`#role-play` (9)](#role-play)
-- [`#vlm` (37)](#vlm)
-- [`#generation` (11)](#generation)
+- [`#planning` (154)](#planning)
+- [`#memory` (46)](#memory)
+- [`#multi-agent` (105)](#multi-agent)
+- [`#world-model` (20)](#world-model)
+- [`#tool-use` (24)](#tool-use)
+- [`#training` (162)](#training)
+- [`#self-improvement` (37)](#self-improvement)
+- [`#prompting` (33)](#prompting)
+- [`#role-play` (14)](#role-play)
+- [`#vlm` (43)](#vlm)
+- [`#generation` (15)](#generation)
 
 ---
 
@@ -54,6 +54,15 @@
 
 ## minecraft
 
+- [2026/11] **Multimodal LLMs Know the Game but Assume the Real World** *arXiv* [[paper](https://arxiv.org/abs/2611.28745)] `#minecraft`
+- [2026/11] **EMIP: Embodied Multi-Party Interaction Platform** *arXiv* [[paper](https://arxiv.org/abs/2611.29333)][[code](https://github.com/AI-Humans-Lab/EMIP-Embodied-Multi-Party-Interaction-Platform)] `#minecraft` `#multi-agent`
+- [2026/11] **LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds** *arXiv* [[paper](https://arxiv.org/abs/2611.40397)] `#minecraft`
+- [2026/08] **GenCoord: Executable Commitments for Embodied LLM Agents under Private Information** *arXiv* [[paper](https://arxiv.org/abs/2608.22055)] `#minecraft`
+- [2026/08] **CEDAR: Automata as Verifiable Interfaces for Language-Guided Embodied Action** *EMNLP 2026* [[paper](https://arxiv.org/abs/2608.27797)] `#minecraft` `#tool-use`
+- [2026/08] **MineCEraft: Evaluating Language Models as Construction Engineers in the World of Minecraft** *Findings of EMNLP 2026* [[paper](https://arxiv.org/abs/2608.28884)] `#minecraft`
+- [2026/07] **MirrorCraft: Paired Evaluation under Hidden Rule Changes in Minecraft** *arXiv* [[paper](https://arxiv.org/abs/2607.29218)] `#minecraft` `#planning` `#self-improvement`
+- [2026/06] **WISE: A Long-Horizon Agent in Minecraft with Why-Which Reasoning** *arXiv* [[paper](https://arxiv.org/abs/2606.12852)] `#minecraft` `#memory`
+- [2026/06] **Multi-agent Framework for Time-Sensitive Complementary Collaboration in Minecraft** *arXiv* [[paper](https://arxiv.org/abs/2606.15684)] `#minecraft` `#multi-agent`
 - [2026/05] **GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.20246)] `#minecraft` `#training` `#vlm`
 - [2026/05] **Ratchet: A Minimal Hygiene Recipe for Self-Evolving LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.22148)] `#minecraft` `#self-improvement`
 - [2026/04] **Experience Transfer for Multimodal LLM Agents in Minecraft Game** *arXiv* [[paper](https://arxiv.org/abs/2604.05533)] `#minecraft`
@@ -117,6 +126,7 @@
 
 ## text-adventure
 
+- [2026/07] **CAST: Game Solvers as Turn-Level Teachers for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2607.25308)][[code](https://github.com/Wloner0809/CAST)] `#text-adventure` `#training`
 - [2026/06] **SIRI: Self-Internalizing Reinforcement Learning with Intrinsic Skills for LLM Agent Training** *arXiv* [[paper](https://arxiv.org/abs/2606.02355)][[code](https://github.com/kirito618/SIRI)] `#text-adventure` `#memory` `#training`
 - [2026/06] **SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale** *arXiv* [[paper](https://arxiv.org/abs/2606.03056)] `#text-adventure` `#memory` `#self-improvement`
 - [2026/06] **LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.06087)] `#text-adventure`
@@ -124,6 +134,7 @@
 - [2026/06] **Cross-Environment Neural Reranking for Sample-Efficient Action Selection in Text-Based Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.02204)] `#text-adventure` `#training`
 - [2026/06] **Unified Context Evolution for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.02304)] `#text-adventure`
 - [2026/06] **When Denser Credit Is Not Enough: Evidence-Calibrated Policy Optimization for Long-Horizon LLM Agent Training** *arXiv* [[paper](https://arxiv.org/abs/2606.05885)] `#text-adventure` `#training`
+- [2026/06] **IVIE: A Neuro-symbolic Approach to Incremental and Validated Generation of Interactive Fiction Worlds** *ICCC 2026* [[paper](https://arxiv.org/abs/2606.13348)] `#text-adventure` `#generation`
 - [2026/05] **T$^2$PO: Uncertainty-Guided Exploration Control for Stable Multi-Turn Agentic Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2605.02178)][[code](https://github.com/WillDreamer/T2PO)] `#text-adventure` `#training`
 - [2026/05] **PRISM: Perception Reasoning Interleaved for Sequential Decision Making** *arXiv* [[paper](https://arxiv.org/abs/2605.05407)] `#text-adventure` `#vlm`
 - [2026/05] **From History to State: Constant-Context Skill Learning for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.05413)] `#text-adventure` `#planning` `#training`
@@ -189,23 +200,16 @@
 - [2025/09] **Reward Is Enough: LLMs Are In-Context Reinforcement Learners** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=keCXNHOe4W)] `#text-adventure` `#training` `#self-improvement`
 - [2025/09] **Natural Language PDDL (NL-PDDL) for Open-world Goal-oriented Commonsense Regression Planning in Embodied AI** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=kWCNhRdcDI)] `#text-adventure` `#planning` `#vlm`
 - [2025/09] **Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=LQD1MrnbxH)] `#text-adventure` `#prompting`
-- [2025/09] **Spinning Straw into Gold: Relabeling LLM Agent Trajectories in Hindsight for Successful Demonstrations** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=QNfmqMSR7r)] `#text-adventure` `#training`
 - [2025/09] **Dual-Scale World Memory for LLM Agents towards Hard-Exploration Problems** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=bH5uHIVtTe)] `#text-adventure`
 - [2025/09] **Code Driven Planning with Domain-Adaptive Selector** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=yDbJHQlrbf)] `#text-adventure` `#planning`
-- [2025/09] **Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=UOzxviKVFO)] `#text-adventure` `#memory` `#training`
 - [2025/09] **DreamPhase: Offline Imagination and Uncertainty-Guided Planning for Large-Language-Model Agents** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=81PJ2KPnmK)] `#text-adventure` `#planning` `#world-model`
-- [2025/09] **Learn the Ropes, Then Trust the Wins: Self-imitation with Progressive Exploration for Agentic Reinforcement Learning** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=Kssko33Ekq)] `#text-adventure` `#tool-use` `#training`
-- [2025/08] **Enhancing Vision-Language Model Training with Reinforcement Learning in Synthetic Worlds for Real-World Success** *Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems 2025* [[paper](https://arxiv.org/abs/2508.04280)] `#text-adventure` `#planning` `#training` `#vlm`
 - [2025/07] **CoEx -- Co-evolving World-model and Exploration** *EMNLP 2025* [[paper](https://arxiv.org/abs/2507.22281)] `#text-adventure` `#planning` `#world-model`
-- [2025/06] **Enhancing Decision-Making of Large Language Models via Actor-Critic** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2506.06376)] `#text-adventure` `#training`
 - [2025/06] **Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search** *arXiv* [[paper](https://arxiv.org/abs/2506.09171)] `#text-adventure` `#planning` `#world-model` `#training`
 - [2025/06] **StoryBench: A Dynamic Benchmark for Evaluating Long-Term Memory with Multi Turns** *arXiv* [[paper](https://arxiv.org/abs/2506.13356)] `#text-adventure` `#memory`
 - [2025/06] **OmniReflect: Discovering Transferable Constitutions for LLM agents via Neuro-Symbolic Reflections** *arXiv* [[paper](https://arxiv.org/abs/2506.17449)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2025/06] **KnowMap: Efficient Knowledge-Driven Task Adaptation for LLMs** *arXiv* [[paper](https://arxiv.org/abs/2506.19527)] `#text-adventure` `#training`
 - [2025/05] **STORY2GAME: Generating (Almost) Everything in an Interactive Fiction Game** *arXiv* [[paper](https://arxiv.org/abs/2505.03547)] `#text-adventure` `#generation`
 - [2025/05] **LLM-BABYBENCH: Understanding and Evaluating Grounded Planning and Reasoning in LLMs** *arXiv* [[paper](https://arxiv.org/abs/2505.12135)][[code](https://github.com/choukrani/llm-babybench}{\text{GitHub}}$)] `#text-adventure` `#planning`
-- [2025/05] **Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2505.19761)] `#text-adventure` `#planning` `#training`
-- [2025/05] **Retrospex: Language Agent Meets Offline Reinforcement Learning Critic** *EMNLP 2025* [[paper](https://arxiv.org/abs/2505.11807)] `#text-adventure` `#training`
 - [2025/05] **Agent-Environment Alignment via Automated Interface Generation** *arXiv* [[paper](https://arxiv.org/abs/2505.21055)][[code](https://github.com/THUNLP-MT/ALIGN)] `#text-adventure` `#tool-use`
 - [2025/05] **Divide, Optimize, Merge: Fine-Grained LLM Agent Optimization at Scale** *arXiv* [[paper](https://arxiv.org/abs/2505.03973)] `#text-adventure`
 - [2025/05] **Self-Generated In-Context Examples Improve LLM Agents for Sequential Decision-Making Tasks** *NeurIPS 2025 poster* [[paper](https://arxiv.org/abs/2505.00234)] `#text-adventure`
@@ -216,7 +220,6 @@
 - [2025/05] **SEEA-R1: Tree-Structured Reinforcement Fine-Tuning for Self-Evolving Embodied Agents** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=dAwKePZvcN)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2025/04] **TALES: Text Adventure Learning Environment Suite** *arXiv* [[paper](https://arxiv.org/abs/2504.14128)] `#text-adventure`
 - [2025/04] **Monte Carlo Planning with Large Language Model for Text-Based Game Agents** *ICLR 2025 Poster* [[paper](https://arxiv.org/abs/2504.16855)] `#text-adventure` `#planning` `#training`
-- [2025/04] **Group-in-Group Policy Optimization for LLM Agent Training** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=QXEhBMNrCW)] `#text-adventure` `#training`
 - [2025/03] **Haunted House: A text-based game for comparing the flexibility of mental models in humans and LLMs** *arXiv* [[paper](https://arxiv.org/abs/2503.16437)] `#text-adventure`
 - [2025/03] **GFlowVLM: Enhancing Multi-step Reasoning in Vision-Language Models with Generative Flow Networks** *CVPR 2025* [[paper](https://arxiv.org/abs/2503.06514)] `#text-adventure` `#planning` `#training` `#vlm`
 - [2025/02] **TextGames: Learning to Self-Play Text-Based Puzzle Games via Language Model Reasoning.** *arXiv* [[paper](https://arxiv.org/pdf/2502.18431)] `#text-adventure` `#self-improvement`
@@ -230,15 +233,12 @@
 - [2024/06] **STARLING: Self-supervised Training of Text-based Reinforcement Learning Agent with Large Language Models** *ACL 2024* [[paper](https://arxiv.org/pdf/2406.05872)][[code](https://github.com/IBM/starling-agent)] `#text-adventure` `#training`
 - [2024/05] **Agent Planning with World Knowledge Model** *NeurIPS 2024* [[paper](https://arxiv.org/pdf/2405.14205)][[code](https://github.com/zjunlp/WKM)] `#text-adventure` `#planning` `#memory` `#world-model`
 - [2024/05] **THREAD: Thinking Deeper with Recursive Spawning** *NAACL 2024* [[paper](https://arxiv.org/pdf/2405.17402)] `#text-adventure` `#prompting`
-- [2024/05] **Policy Improvement using Language Feedback Models** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=FVgCwcwpJw)] `#text-adventure` `#training`
 - [2024/05] **AutoManual: Constructing Instruction Manuals by LLM Agents via Interactive Environmental Learning** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=Pwl9n4zlf5)][[code](https://github.com/minghchen/automanual)] `#text-adventure` `#planning`
 - [2024/04] **Learning From Failure: Integrating Negative Examples When Fine-tuning Large Language Models as Agent** *arXiv* [[paper](https://arxiv.org/pdf/2402.11651)][[code](https://github.com/Reason-Wang/NAT)] `#text-adventure` `#tool-use` `#training`
-- [2024/04] **ReAct Meets ActRe: When Language Agents Enjoy Training Data Autonomy** *arXiv* [[paper](https://arxiv.org/pdf/2403.14589)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/03] **KnowAgent: Knowledge-Augmented Planning for LLM-Based Agents** *NAACL 2024* [[paper](https://arxiv.org/abs/2403.03101.pdf)][[code](https://github.com/zjunlp/KnowAgent)] `#text-adventure` `#planning`
 - [2024/03] **Language Guided Exploration for RL Agents in Text Environments** *NAACL 2024* [[paper](https://arxiv.org/abs/2403.03141.pdf)][[code](https://github.com/hitzkrieg/drrn-scienceworld-clone)] `#text-adventure` `#training`
 - [2024/03] **Trial and Error: Exploration-Based Trajectory Optimization for LLM Agents** *ACL 2024* [[paper](https://arxiv.org/pdf/2403.02502)][[code](https://github.com/Yifan-Song793/ETO)] `#text-adventure` `#training` `#self-improvement`
 - [2024/03] **O3D: Offline Data-driven Discovery and Distillation for Sequential Decision-Making with Large Language Models** *COLM* [[paper](https://openreview.net/forum?id=bkY8zEDdH9)] `#text-adventure` `#training`
-- [2024/03] **ReAct Meets ActRe: Autonomous Annotation of Agent Trajectories for Contrastive Self-Training** *COLM* [[paper](https://openreview.net/forum?id=0VLBwQGWpA)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/03] **StateFlow: Enhancing LLM Task-Solving through State-Driven Workflows** *COLM* [[paper](https://openreview.net/forum?id=3nTbuygoop)] `#text-adventure` `#planning` `#self-improvement`
 - [2024/02] **Soft Self-Consistency Improves Language Model Agents** *arXiv* [[paper](https://arxiv.org/abs/2402.13212.pdf)][[code](https://github.com/HanNight/soft_self_consistency)] `#text-adventure` `#self-improvement`
 - [2024/02] **Empowering Large Language Model Agents through Action Learning** *COLM* [[paper](https://arxiv.org/abs/2402.15809)][[code](https://github.com/zhao-ht/LearnAct)] `#text-adventure` `#planning` `#self-improvement`
@@ -255,6 +255,24 @@
 
 ## communication
 
+- [2026/11] **Language as Trait, Politeness as Strategy: Controlled Tests of Linguistic Effects in LLM Social-Deduction Agents** *arXiv* [[paper](https://arxiv.org/abs/2611.09768)] `#communication`
+- [2026/11] **AVCORP: Identifying and Resisting Deception via Communication Theory and Theory of Mind** *arXiv* [[paper](https://arxiv.org/abs/2611.10176)] `#communication`
+- [2026/11] **Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf** *arXiv* [[paper](https://arxiv.org/abs/2611.33747)][[code](https://github.com/justinchoi929/Tells-of-a-Lying-Machine)] `#communication`
+- [2026/10] **Playing social deduction games with reinforcement fine-tuned large language models** *arXiv* [[paper](https://arxiv.org/abs/2610.04261)] `#communication` `#multi-agent` `#training`
+- [2026/10] **Communication Shapes Collective Inference in Self-Adapting LLM Societies: Evidence from Mafia** *arXiv* [[paper](https://arxiv.org/abs/2610.05041)] `#communication`
+- [2026/10] **Looking Into The Past: The Impact of Context on Detecting Deceptive Statements** *arXiv* [[paper](https://arxiv.org/abs/2610.27407)] `#communication`
+- [2026/10] **Beyond What to Say: Proactive Utterance Timing with Inner Thoughts for Werewolf Agents** *arXiv* [[paper](https://arxiv.org/abs/2610.32107)] `#communication` `#self-improvement`
+- [2026/09] **MARBO: Relational Belief Grounding for LLM Agents in Social Deduction Games** *EMNLP 2026* [[paper](https://arxiv.org/abs/2609.06563)][[code](https://github.com/PleaseTakemeAway/MARBO)] `#communication` `#multi-agent`
+- [2026/09] **Do LLMs Trust the Accuser or the Accusation? Measuring Belief Shifts in Werewolf** *EMNLP 2026* [[paper](https://arxiv.org/abs/2609.12446)] `#communication`
+- [2026/08] **Persuasive and Compliant Tendencies Predict Group Decision-Making in Humans and Language Models** *arXiv* [[paper](https://arxiv.org/abs/2608.08199)] `#communication`
+- [2026/08] **Avalon-ToM-Bench: Evaluating Fine-Grained Theory of Mind via Asymmetric Game Mechanics** *arXiv* [[paper](https://arxiv.org/abs/2608.09638)] `#communication` `#planning`
+- [2026/07] **MafiaScope: Inspecting Multi-Agent Reasoning in Social Deduction Games** *arXiv* [[paper](https://arxiv.org/abs/2607.10645)][[code](https://github.com/karpovilia/mafiascope)] `#communication` `#multi-agent`
+- [2026/07] **Auditing Belief-Conditioned LLM Agents in Hidden-Information Social Deduction Games** *arXiv* [[paper](https://arxiv.org/abs/2607.10814)] `#communication` `#multi-agent`
+- [2026/07] **Even More Deception: Objective Misalignment in Mixed-Motive LLM Multi-Agent Systems** *arXiv* [[paper](https://arxiv.org/abs/2607.26120)] `#communication` `#multi-agent`
+- [2026/07] **CaM-Wolf: Causal-Aware Multimodal Agents for Social Deduction Games** *ACM MM 2026* [[paper](https://arxiv.org/abs/2607.26393)] `#communication` `#training`
+- [2026/07] **Can Agents Deceive? Evaluating Reasoning and Deception in ParliamentBench using a Social Deduction Game** *arXiv* [[paper](https://arxiv.org/abs/2607.28146)] `#communication` `#role-play`
+- [2026/06] **Symbolic Reasoning Frameworks Trigger Memory-Mediated Ecosystem Dynamics in Multi-Agent LLM Systems** *arXiv* [[paper](https://arxiv.org/abs/2606.07552)] `#communication` `#multi-agent`
+- [2026/06] **Triadic Werewolf: A Jester Role for Multi-Hop Theory of Mind in LLMs** *arXiv* [[paper](https://arxiv.org/abs/2606.27909)] `#communication` `#multi-agent`
 - [2026/05] **Evaluating Large Language Models in a Complex Hidden Role Game** *arXiv* [[paper](https://arxiv.org/abs/2605.22826)] `#communication` `#planning`
 - [2026/05] **QUACK: Questioning, Understanding, and Auditing Communicated Knowledge in Multimodal Social Deduction Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.27068)][[code](https://github.com/AAAAA-Academia-Attractions/QUACK)] `#communication`
 - [2026/05] **MINDGAMES: A Live Arena for Evaluating Social and Strategic Reasoning in Multi-Agent LLMs** *arXiv* [[paper](https://arxiv.org/abs/2605.29512)] `#communication` `#multi-agent`
@@ -305,8 +323,30 @@
 
 ## competition
 
+- [2026/11] **Search-Tree-Grounded Explanations for Chess** *arXiv* [[paper](https://arxiv.org/abs/2611.36459)] `#competition` `#prompting`
+- [2026/11] **When Should a Language Model Change Its Move? Paired Shot and Pass Decisions in Purdue Football Chess** *arXiv* [[paper](https://arxiv.org/abs/2611.39702)] `#competition`
+- [2026/10] **Finding the Move Is Not Winning the Game: XiangqiBench for Closed-Loop Evaluation of LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2610.02425)] `#competition`
+- [2026/10] **Language Models that Play Chess and Explain Their Moves** *arXiv* [[paper](https://arxiv.org/abs/2610.03695)] `#competition`
+- [2026/10] **Recognizing Atari and Assessing Sente: Controlled Evaluation Tasks for Language-Based Go Agents** *arXiv* [[paper](https://arxiv.org/abs/2610.22953)] `#competition` `#training`
+- [2026/10] **Text Is the Bottleneck: A Small-Scale Replication of LLM Game Playing in Riichi Mahjong** *arXiv* [[paper](https://arxiv.org/abs/2610.34791)] `#competition`
+- [2026/09] **Exploring Collaboration between a language and a non-language agent** *EMNLP 2026* [[paper](https://arxiv.org/abs/2609.00474)] `#competition`
+- [2026/09] **Abstraction Agent** *EMNLP 2026* [[paper](https://arxiv.org/abs/2609.04303)][[code](https://github.com/lbn187/AbstractionAgent)] `#competition` `#prompting`
+- [2026/09] **Do Chess Explanations Reflect Model Decisions? Behavioral and Token-Level Tests of LLM Reasoning Faithfulness** *BlackboxNLP@EMNLP 2026* [[paper](https://arxiv.org/abs/2609.22245)] `#competition`
+- [2026/09] **Game Arena: Strategic LLM Evaluation in Competitive Environments** *arXiv* [[paper](https://arxiv.org/abs/2609.31473)] `#competition` `#planning`
+- [2026/08] **Hallucinations on the Board: Tool-Augmented Evaluation of LLM Chess Commentary** *arXiv* [[paper](https://arxiv.org/abs/2608.04240)] `#competition` `#tool-use`
+- [2026/08] **AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games** *arXiv* [[paper](https://arxiv.org/abs/2608.06362)] `#competition`
+- [2026/08] **Solver-Guided Reasoning for Mixed-Equilibrium Strategies** *arXiv* [[paper](https://arxiv.org/abs/2608.06741)] `#competition` `#planning`
+- [2026/08] **LLMs Are Not Good Strategists, Yet Memory-Enhanced Agency Boosts Reasoning** *arXiv* [[paper](https://arxiv.org/abs/2608.12626)] `#competition` `#memory`
+- [2026/08] **Confident at the moment of action: belief miscalibration in LLM play under hidden information** *arXiv* [[paper](https://arxiv.org/abs/2608.24691)] `#competition`
+- [2026/07] **Behavioural Signatures of Risk-Sensitive Decision-Making in Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2607.10251)][[code](https://github.com/XuankunRong/AgentTexasPoker)] `#competition` `#self-improvement`
+- [2026/07] **Communicating Chess Strategies in Natural Language** *EMNLP 2026* [[paper](https://arxiv.org/abs/2607.11486)] `#competition`
+- [2026/07] **When a Verified World Model Still Loses: Play-Adequacy vs Prediction-Accuracy in LLM-Synthesized Code World Models** *arXiv* [[paper](https://arxiv.org/abs/2607.14169)] `#competition` `#planning` `#world-model`
+- [2026/07] **Understanding Reasoning from Pretraining to Post-Training** *arXiv* [[paper](https://arxiv.org/abs/2607.16097)] `#competition` `#training`
 - [2026/06] **Doing What They Say, Not What They Reason: Locating the Faithfulness Gap in LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.00476)] `#competition`
 - [2026/06] **SMAC-Talk: A Natural Language Extension of the StarCraft Multi-Agent Challenge for Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2606.04202)] `#competition` `#multi-agent`
+- [2026/06] **From Player to Master: Enhancing Test-Time Learning of LLM Agents via Reinforcement Learning over Memory** *ICML 2026* [[paper](https://arxiv.org/abs/2606.08656)] `#competition` `#training`
+- [2026/06] **Poker Arena: Multi-Axis Profiling of Strategic Reasoning and Memory in LLMs** *arXiv* [[paper](https://arxiv.org/abs/2606.13815)] `#competition` `#memory`
+- [2026/06] **Age of LLM: A Strategic 1v1 Benchmark for Reasoning, Diplomacy and Reliability of Large Language Models under Fog of War** *arXiv* [[paper](https://arxiv.org/abs/2606.24391)] `#competition`
 - [2026/05] **GAMBIT: A Three-Mode Benchmark for Adversarial Robustness in Multi-Agent LLM Collectives** *arXiv* [[paper](https://arxiv.org/abs/2605.09027)] `#competition` `#multi-agent` `#prompting`
 - [2026/05] **Watermarking Game-Playing Agents in Perfect-Information Extensive-Form Games** *arXiv* [[paper](https://arxiv.org/abs/2605.14283)] `#competition`
 - [2026/05] **Generalization or Memorization? Brittleness Testing for Chess-Trained Language Models** *arXiv* [[paper](https://arxiv.org/abs/2605.17565)] `#competition` `#training`
@@ -359,6 +399,17 @@
 
 ## cooperation
 
+- [2026/11] **Zero-Shot Coordination among LLM Agents** *NeurIPS 2026* [[paper](https://arxiv.org/abs/2611.06409)][[code](https://github.com/ahayler/zsc-llm-agents)] `#cooperation` `#prompting`
+- [2026/11] **Bad Apples in the Kitchen: How LLM Teams Detect, Correct, and Calibrate Against Their Misaligned Members** *arXiv* [[paper](https://arxiv.org/abs/2611.22342)] `#cooperation` `#multi-agent`
+- [2026/11] **Dynamic Task Allocation with Dialogue** *arXiv* [[paper](https://arxiv.org/abs/2611.23119)] `#cooperation` `#multi-agent`
+- [2026/11] **Coding Agents Are Zero-Shot Coordinators** *arXiv* [[paper](https://arxiv.org/abs/2611.37528)] `#cooperation` `#self-improvement` `#prompting`
+- [2026/10] **Do LLMs Act on What They Know? From Partner Representations to Cooperative Actions** *arXiv* [[paper](https://arxiv.org/abs/2610.08129)] `#cooperation`
+- [2026/10] **ToM2Vec: Continuous Theory-of-Mind Tokens for Multi-Agent Coordination** *arXiv* [[paper](https://arxiv.org/abs/2610.29934)] `#cooperation` `#multi-agent`
+- [2026/10] **DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination** *arXiv* [[paper](https://arxiv.org/abs/2610.31511)] `#cooperation` `#planning` `#vlm`
+- [2026/09] **Theory of Scene: Breaking the Symmetry Trap in Multi-Agent LLM Coordination** *arXiv* [[paper](https://arxiv.org/abs/2609.32939)] `#cooperation` `#multi-agent` `#prompting`
+- [2026/08] **SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction** *arXiv* [[paper](https://arxiv.org/abs/2608.01652)] `#cooperation` `#planning` `#multi-agent` `#training`
+- [2026/08] **Bayesian Partner Modelling enables Adaptive Replanning for LLM Coordination** *arXiv* [[paper](https://arxiv.org/abs/2608.18490)] `#cooperation` `#multi-agent`
+- [2026/06] **Distilling LLM Reasoning into an Interpretable Policy Tree for Human-AI Collaboration** *EMNLP 2026* [[paper](https://arxiv.org/abs/2606.08596)] `#cooperation` `#multi-agent` `#training`
 - [2026/04] **Don't Make the LLM Read the Graph: Make the Graph Think** *arXiv* [[paper](https://arxiv.org/abs/2604.23057)] `#cooperation` `#multi-agent`
 - [2026/03] **On the Strengths and Weaknesses of Data for Open-set Embodied Assistance** *arXiv* [[paper](https://arxiv.org/abs/2603.04819)] `#cooperation` `#training`
 - [2025/12] **ReCollab: Retrieval-Augmented LLMs for Cooperative Ad-hoc Teammate Modeling** *arXiv* [[paper](https://arxiv.org/abs/2512.22129)] `#cooperation` `#memory`
@@ -377,8 +428,27 @@
 
 ## sim-social
 
+- [2026/11] **Measuring Model-Specific Alignment Drift in LLM-Based Opinion Dynamics** *arXiv* [[paper](https://arxiv.org/abs/2611.03980)] `#sim-social` `#world-model`
+- [2026/11] **Same Contacts, Different Rooms:Meeting Format Shapes LLM Group Influence Beyond Pairwise Contact Counts** *arXiv* [[paper](https://arxiv.org/abs/2611.10641)] `#sim-social`
+- [2026/11] **Deterministic Narrative Gravity: Bridging Theory of Mind and Historical Simulation through ABM-LLM Architectures** *Journal of Computer Applications in Archaeology* [[paper](https://arxiv.org/abs/2611.11212)] `#sim-social` `#multi-agent`
+- [2026/11] **ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2611.24517)] `#sim-social`
+- [2026/11] **Modeling Event-Conditioned Emotional Expression Response with LLM Agents in a Synthetic Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2611.31851)] `#sim-social`
+- [2026/10] **From Caricature to Collective Artifact: How Persona Construction Drives Polarization in Generative Social Simulations** *arXiv* [[paper](https://arxiv.org/abs/2610.16498)] `#sim-social` `#role-play`
+- [2026/10] **When Extremists Enter LLM Societies: Investigating Extreme Behavior in Multi-Agent Systems** *arXiv* [[paper](https://arxiv.org/abs/2610.19863)] `#sim-social` `#multi-agent`
+- [2026/10] **The Butterfly Effect in LLM Social Simulations: From Architecture Sensitivity to Robustness Audits** *arXiv* [[paper](https://arxiv.org/abs/2610.28981)] `#sim-social` `#multi-agent` `#role-play`
+- [2026/10] **LLM-Augmented Agent-Based Simulation of Cyber Social Agents** *arXiv* [[paper](https://arxiv.org/abs/2610.32988)] `#sim-social`
+- [2026/10] **Rethinking Social Simulation in Open-Population Systems: From Persistent Agents to Communication Processes** *arXiv* [[paper](https://arxiv.org/abs/2610.37687)] `#sim-social`
+- [2026/09] **Classic AI Scaffolding for LLM Social Agents** *arXiv* [[paper](https://arxiv.org/abs/2609.01167)] `#sim-social`
+- [2026/09] **Bayesian Belief Layer for Controllable Opinion Dynamics in LLM Agents** *REALM@EMNLP 2026* [[paper](https://arxiv.org/abs/2609.21997)] `#sim-social`
+- [2026/09] **Mind or Message? Auditing Theory of Mind in Multi-Agent Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2609.24146)] `#sim-social` `#multi-agent`
+- [2026/09] **Illusory Truth or Mere Exposure? Model-Dependent Repetition Effects in LLM-Based Social Media Simulations** *COLM 2026* [[paper](https://arxiv.org/abs/2609.36278)] `#sim-social` `#planning`
+- [2026/08] **Modeling Social Dynamics with an LLM-Enabled Agent Based Network-Dynamic (LAND) Model** *arXiv* [[paper](https://arxiv.org/abs/2608.00929)] `#sim-social`
+- [2026/08] **Minimal Local Simulation Foundations for LLM- and VLM-Driven Agents in 2D and 3D Environments** *arXiv* [[paper](https://arxiv.org/abs/2608.22833)] `#sim-social` `#multi-agent` `#vlm`
+- [2026/08] **Agentopia on a Consumer GPU: A Reduced-Scale Long-Horizon Port with an 8B Model** *arXiv* [[paper](https://arxiv.org/abs/2608.24215)] `#sim-social` `#multi-agent` `#role-play`
 - [2026/06] **Can LLM Agents Sustain Long-Horizon Organizational Dynamics?** *arXiv* [[paper](https://arxiv.org/abs/2606.01199)] `#sim-social` `#planning` `#multi-agent`
 - [2026/06] **Think-Before-Speak: From Internal Evaluation to Public Expression in Multi-Agent Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2606.03137)] `#sim-social` `#multi-agent`
+- [2026/06] **Agentopia: Long-Term Life Simulation and Learning in Agent Societies** *arXiv* [[paper](https://arxiv.org/abs/2606.07513)] `#sim-social` `#multi-agent`
+- [2026/06] **ThreadBench: Benchmarking Realism in Agentic Simulation of Real-world Discussions** *arXiv* [[paper](https://arxiv.org/abs/2606.14715)] `#sim-social`
 - [2026/05] **GASim: A Graph-Accelerated Hybrid Framework for Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2605.07692)][[code](https://github.com/Jasmine0201/GASim)] `#sim-social` `#memory` `#multi-agent`
 - [2026/05] **ScioMind: Cognitively Grounded Multi-Agent Social Simulation with Anchoring-Based Belief Dynamics and Dynamic Profiles** *arXiv* [[paper](https://arxiv.org/abs/2605.13725)] `#sim-social` `#memory` `#multi-agent`
 - [2026/05] **ALSO: Adversarial Online Strategy Optimization for Social Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.15768)] `#sim-social` `#multi-agent` `#training`
@@ -436,6 +506,7 @@
 
 ## sim-embodied
 
+- [2026/07] **Mosaic: Runtime-Efficient Multi-Agent Embodied Planning** *ICML 2026* [[paper](https://arxiv.org/abs/2607.09603)] `#sim-embodied` `#planning` `#multi-agent`
 - [2026/05] **Agent-BRACE: Decoupling Beliefs from Actions in Long-Horizon Tasks via Verbalized State Uncertainty** *arXiv* [[paper](https://arxiv.org/abs/2605.11436)] `#sim-embodied` `#training`
 - [2026/05] **Probing Embodied LLMs: When Higher Observation Fidelity Hurts Problem Solving** *arXiv* [[paper](https://arxiv.org/abs/2605.20072)] `#sim-embodied`
 - [2026/02] **To Move or Not to Move: Constraint-based Planning Enables Zero-Shot Generalization for Interactive Navigation** *arXiv* [[paper](https://arxiv.org/abs/2602.20055)] `#sim-embodied` `#planning` `#prompting` `#vlm`
@@ -456,10 +527,14 @@
 
 ## sim-other
 
+- [2026/10] **Rome Wasn't Built in One Turn: Replay-Grounded Reward Signals for Long-Horizon Freeciv Agents** *arXiv* [[paper](https://arxiv.org/abs/2610.41264)] `#sim-other`
+- [2026/06] **To Nuke or Not to Nuke: LLMs' (Missing) Ethical Reasoning and Actions in a High-Stakes Decision-Making Simulation** *Findings of EMNLP 2026* [[paper](https://arxiv.org/abs/2606.08310)] `#sim-other` `#self-improvement`
+- [2026/06] **SAGA: Scene-Aware, Goal-Evolving Agents for Long-Horizon Strategy Game Planning** *arXiv* [[paper](https://arxiv.org/abs/2606.29932)][[code](https://github.com/Kazecloudk/SAGA-Scene-Aware-Goal-Evolving-Agents-for-Long-Horizon-Strategy-Game-Planning)] `#sim-other` `#planning` `#multi-agent` `#tool-use`
 - [2024/01] **CivRealm: A Learning and Reasoning Odyssey in Civilization for Decision-Making Agents** *ICLR 2024* [[paper](https://arxiv.org/abs/2401.10568.pdf)][[code](https://github.com/bigai-ai/civrealm)] `#sim-other`
 
 ## crafter
 
+- [2026/07] **AutoMem: Automated Learning of Memory as a Cognitive Skill** *arXiv* [[paper](https://arxiv.org/abs/2607.01224)] `#crafter` `#tool-use`
 - [2025/09] **Goal-Guided Efficient Exploration via Large Language Model in Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2509.22008)] `#crafter` `#planning` `#training`
 - [2025/08] **HERAKLES: Hierarchical Skill Compilation for Open-ended LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2508.14751)] `#crafter` `#planning` `#training`
 - [2025/06] **Automated Skill Discovery for Language Agents through Exploration and Iterative Feedback** *arXiv* [[paper](https://arxiv.org/abs/2506.04287)] `#crafter` `#self-improvement`
@@ -477,6 +552,10 @@
 
 ## action
 
+- [2026/12] **NetHack+: A Configurable Environment for Long-Horizon Agent Research** *arXiv* [[paper](https://arxiv.org/abs/2612.06161)] `#action` `#training`
+- [2026/09] **PlayTrain: An Efficient Reinforcement Learning Framework for LLM-Generated Adaptable JavaScript Games** *arXiv* [[paper](https://arxiv.org/abs/2609.09059)] `#action` `#training` `#generation`
+- [2026/09] **Up and Down the Abstraction Ladder: Code-Based Skills for Language Agents** *arXiv* [[paper](https://arxiv.org/abs/2609.31076)] `#action` `#tool-use` `#training`
+- [2026/06] **The Latent Bridge: A Continuous Slow-Fast Channel for Real-Time Game Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.24470)] `#action` `#planning` `#vlm`
 - [2026/05] **Odysseus: Scaling VLMs to 100+ Turn Decision-Making in Games via Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2605.00347)] `#action` `#training` `#vlm`
 - [2026/05] **ANO: A Principled Approach to Robust Policy Optimization** *arXiv* [[paper](https://arxiv.org/abs/2605.02320)] `#action` `#training`
 - [2026/05] **Brain alignment of reasoning and action representations from vision-language and action models during naturalistic gameplay** *arXiv* [[paper](https://arxiv.org/abs/2605.19352)] `#action` `#planning` `#training` `#vlm`
@@ -492,8 +571,6 @@
 - [2025/08] **Learning Game-Playing Agents with Generative Code Optimization** *arXiv* [[paper](https://arxiv.org/abs/2508.19506)] `#action` `#training` `#self-improvement`
 - [2025/05] **Frog Soup: Zero-Shot, In-Context, and Sample-Efficient Frogger Agents** *arXiv* [[paper](https://arxiv.org/abs/2505.03947)][[code](https://github.com/AlienKevin/frogger)] `#action` `#training`
 - [2025/05] **Multiple Weaks Win Single Strong: Large Language Models Ensemble Weak Reinforcement Learning Agents into a Supreme One** *arXiv* [[paper](https://arxiv.org/abs/2505.15306)] `#action` `#training`
-- [2025/05] **Prompted Policy Search: Reinforcement Learning through Linguistic and Numerical Reasoning in LLMs** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=95plu1Mo20)] `#action` `#training`
-- [2025/05] **LLM-Explorer: A Plug-in Reinforcement Learning Policy Exploration Enhancement Driven by Large Language Models** *NeurIPS 2025 spotlight* [[paper](https://openreview.net/forum?id=VA5P0rUZPx)][[code](https://github.com/tsinghua-fib-lab/LLM-Explorer)] `#action` `#training`
 - [2025/05] **PoE-World: Compositional World Modeling with Products of Programmatic Experts** *NeurIPS 2025 spotlight* [[paper](https://openreview.net/forum?id=obwRcksFZw)] `#action` `#planning` `#world-model`
 - [2025/04] **Better Decisions through the Right Causal World Model** *arXiv* [[paper](https://arxiv.org/abs/2504.07257)] `#action` `#planning` `#world-model` `#training`
 - [2025/01] **LMAct: A Benchmark for In-Context Imitation Learning with Long Multimodal Demonstrations** *ICML 2025 poster* [[paper](https://openreview.net/forum?id=8aChcUzAhI)] `#action` `#planning` `#training`
@@ -515,6 +592,9 @@
 
 ## benchmark
 
+- [2026/12] **3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities** *arXiv* [[paper](https://arxiv.org/abs/2612.01413)] `#benchmark`
+- [2026/11] **Can Vision-Language Models Synthesize Executable Game-Playing Programs?** *arXiv* [[paper](https://arxiv.org/abs/2611.27741)] `#benchmark` `#vlm`
+- [2026/11] **Schedule, Rank, Profile: Continuous Evaluation of LLM Agents in Games** *arXiv* [[paper](https://arxiv.org/abs/2611.28368)] `#benchmark` `#planning`
 - [2026/01] **NitroGen: An Open Foundation Model for Generalist Gaming Agents** *arXiv* [[paper](https://arxiv.org/abs/2601.02427)] `#benchmark` `#training`
 - [2025/10] **Think Globally, Group Locally: Evaluating LLMs Using Multi-Lingual Word Grouping Games** *EMNLP 2025* [[paper](https://arxiv.org/abs/2510.14030)] `#benchmark`
 - [2025/06] **Orak: A Foundational Benchmark for Training and Evaluating LLM Agents on Diverse Video Games** *arXiv* [[paper](https://arxiv.org/pdf/2506.03610)][[code](https://github.com/krafton-ai/Orak)] `#benchmark` `#training`
@@ -524,6 +604,18 @@
 
 ## other
 
+- [2026/11] **TactiNavi: Serving and Revising an LLM Game Coach with Explicit Strategy Conditions** *arXiv* [[paper](https://arxiv.org/abs/2611.04772)]
+- [2026/11] **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent** *arXiv* [[paper](https://arxiv.org/abs/2611.18397)] `#training` `#vlm`
+- [2026/11] **Off-the-Shelf Autonomous Agents for Game Playtesting** *arXiv* [[paper](https://arxiv.org/abs/2611.31570)]
+- [2026/11] **Coding4Games: Can Modern Coding Agents Play Modern Video Games?** *arXiv* [[paper](https://arxiv.org/abs/2611.31974)]
+- [2026/11] **Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges** *arXiv* [[paper](https://arxiv.org/abs/2611.37849)] `#training` `#vlm`
+- [2026/10] **CriticaLLM: Using LLMs as Autonomous Game Master for Tabletop Role-Playing Games** *arXiv* [[paper](https://arxiv.org/abs/2610.21525)] `#generation`
+- [2026/09] **AI for Games in the Foundation Model Era** *arXiv* [[paper](https://arxiv.org/abs/2609.16679)]
+- [2026/09] **OptiArena: Can LLMs Improve Executable Algorithms under Fixed Resource Budgets?** *Findings of EMNLP 2026* [[paper](https://arxiv.org/abs/2609.32227)][[code](https://github.com/WJ-Peng/OptiArena)]
+- [2026/09] **Modular Discovery of General Game-Playing Algorithms with Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2609.33115)] `#planning` `#multi-agent` `#training`
+- [2026/08] **Training a Conditioned Video Game Agent on a VLM Annotated Dataset** *arXiv* [[paper](https://arxiv.org/abs/2608.05954)] `#training` `#vlm`
+- [2026/07] **Assessing Rule Adherence of LLM Adjudicators in Call of Cthulhu TRPG** *arXiv* [[paper](https://arxiv.org/abs/2607.02802)][[code](https://github.com/answerrtx/CoC-Seduce)] `#multi-agent`
+- [2026/06] **Orchestrated Reality: From Role-Play to Living, Playable Game Worlds -- LLM-Driven World Simulation as a Parameterized-Action POMDP** *arXiv* [[paper](https://arxiv.org/abs/2606.16014)] `#role-play` `#generation`
 - [2026/04] **GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents** *arXiv* [[paper](https://arxiv.org/abs/2604.07429)] `#planning` `#vlm`
 - [2026/04] **Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2604.21896)] `#tool-use` `#training` `#self-improvement`
 - [2026/04] **From World-Gen to Quest-Line: A Dependency-Driven Prompt Pipeline for Coherent RPG Generation** *arXiv* [[paper](https://arxiv.org/abs/2604.25482)] `#planning` `#generation`
@@ -554,8 +646,21 @@
 
 ## planning
 
+- [2026/11] **Schedule, Rank, Profile: Continuous Evaluation of LLM Agents in Games** *arXiv* [[paper](https://arxiv.org/abs/2611.28368)] `#benchmark` `#planning`
+- [2026/10] **DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination** *arXiv* [[paper](https://arxiv.org/abs/2610.31511)] `#cooperation` `#planning` `#vlm`
+- [2026/09] **Game Arena: Strategic LLM Evaluation in Competitive Environments** *arXiv* [[paper](https://arxiv.org/abs/2609.31473)] `#competition` `#planning`
+- [2026/09] **Modular Discovery of General Game-Playing Algorithms with Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2609.33115)] `#planning` `#multi-agent` `#training`
+- [2026/09] **Illusory Truth or Mere Exposure? Model-Dependent Repetition Effects in LLM-Based Social Media Simulations** *COLM 2026* [[paper](https://arxiv.org/abs/2609.36278)] `#sim-social` `#planning`
+- [2026/08] **SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction** *arXiv* [[paper](https://arxiv.org/abs/2608.01652)] `#cooperation` `#planning` `#multi-agent` `#training`
+- [2026/08] **Solver-Guided Reasoning for Mixed-Equilibrium Strategies** *arXiv* [[paper](https://arxiv.org/abs/2608.06741)] `#competition` `#planning`
+- [2026/08] **Avalon-ToM-Bench: Evaluating Fine-Grained Theory of Mind via Asymmetric Game Mechanics** *arXiv* [[paper](https://arxiv.org/abs/2608.09638)] `#communication` `#planning`
+- [2026/07] **Mosaic: Runtime-Efficient Multi-Agent Embodied Planning** *ICML 2026* [[paper](https://arxiv.org/abs/2607.09603)] `#sim-embodied` `#planning` `#multi-agent`
+- [2026/07] **When a Verified World Model Still Loses: Play-Adequacy vs Prediction-Accuracy in LLM-Synthesized Code World Models** *arXiv* [[paper](https://arxiv.org/abs/2607.14169)] `#competition` `#planning` `#world-model`
+- [2026/07] **MirrorCraft: Paired Evaluation under Hidden Rule Changes in Minecraft** *arXiv* [[paper](https://arxiv.org/abs/2607.29218)] `#minecraft` `#planning` `#self-improvement`
 - [2026/06] **Can LLM Agents Sustain Long-Horizon Organizational Dynamics?** *arXiv* [[paper](https://arxiv.org/abs/2606.01199)] `#sim-social` `#planning` `#multi-agent`
 - [2026/06] **From Reward-Hack Activations to Agentic Risk States: Context-Calibrated Mechanistic Monitoring in LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.06223)] `#text-adventure` `#planning`
+- [2026/06] **The Latent Bridge: A Continuous Slow-Fast Channel for Real-Time Game Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.24470)] `#action` `#planning` `#vlm`
+- [2026/06] **SAGA: Scene-Aware, Goal-Evolving Agents for Long-Horizon Strategy Game Planning** *arXiv* [[paper](https://arxiv.org/abs/2606.29932)][[code](https://github.com/Kazecloudk/SAGA-Scene-Aware-Goal-Evolving-Agents-for-Long-Horizon-Strategy-Game-Planning)] `#sim-other` `#planning` `#multi-agent` `#tool-use`
 - [2026/05] **From History to State: Constant-Context Skill Learning for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.05413)] `#text-adventure` `#planning` `#training`
 - [2026/05] **PriorZero: Bridging Language Priors and World Models for Decision Making** *arXiv* [[paper](https://arxiv.org/abs/2605.12289)][[code](https://github.com/opendilab/LightZero)] `#text-adventure` `#planning` `#world-model` `#training`
 - [2026/05] **Brain alignment of reasoning and action representations from vision-language and action models during naturalistic gameplay** *arXiv* [[paper](https://arxiv.org/abs/2605.19352)] `#action` `#planning` `#training` `#vlm`
@@ -606,7 +711,6 @@
 - [2025/09] **ReCAPA: Hierarchical Predictive Correction to Mitigate Cascading Failures** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=WC6MJ5r5Bj)] `#sim-embodied` `#planning`
 - [2025/09] **DreamPhase: Offline Imagination and Uncertainty-Guided Planning for Large-Language-Model Agents** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=81PJ2KPnmK)] `#text-adventure` `#planning` `#world-model`
 - [2025/08] **CausalMACE: Causality Empowered Multi-Agents in Minecraft Cooperative Tasks** *Findings of EMNLP 2025* [[paper](https://arxiv.org/abs/2508.18797)] `#minecraft` `#planning` `#multi-agent`
-- [2025/08] **Enhancing Vision-Language Model Training with Reinforcement Learning in Synthetic Worlds for Real-World Success** *Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems 2025* [[paper](https://arxiv.org/abs/2508.04280)] `#text-adventure` `#planning` `#training` `#vlm`
 - [2025/08] **CausalPlan: Empowering Efficient LLM Multi-Agent Collaboration Through Causality-Driven Planning** *arXiv* [[paper](https://arxiv.org/abs/2508.13721)] `#cooperation` `#planning` `#multi-agent` `#training`
 - [2025/08] **SC2Arena and StarEvolve: Benchmark and Self-Improvement Framework for LLMs in Complex Decision-Making Tasks** *arXiv* [[paper](https://arxiv.org/abs/2508.10428)] `#competition` `#planning` `#training` `#self-improvement`
 - [2025/08] **HERAKLES: Hierarchical Skill Compilation for Open-ended LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2508.14751)] `#crafter` `#planning` `#training`
@@ -620,7 +724,6 @@
 - [2025/05] **Knowledge Retrieval in LLM Gaming: A Shift from Entity-Centric to Goal-Oriented Graphs** *Knowledge-Based Systems 2025* [[paper](https://arxiv.org/abs/2505.18607)] `#minecraft` `#planning` `#memory`
 - [2025/05] **lmgame-Bench: How Good are LLMs at Playing Games?."** *ICLR 2026 Poster* [[paper](https://arxiv.org/pdf/2505.15146)][[code](https://github.com/lmgame-org/GamingAgent/tree/main/lmgame-bench)] `#benchmark` `#planning` `#training`
 - [2025/05] **LLM-BABYBENCH: Understanding and Evaluating Grounded Planning and Reasoning in LLMs** *arXiv* [[paper](https://arxiv.org/abs/2505.12135)][[code](https://github.com/choukrani/llm-babybench}{\text{GitHub}}$)] `#text-adventure` `#planning`
-- [2025/05] **Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2505.19761)] `#text-adventure` `#planning` `#training`
 - [2025/05] **ActiveVOO: Value of Observation Guided Active Knowledge Acquisition for Open-World Embodied Lifted Regression Planning** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=cZVYswQQMt)] `#text-adventure` `#planning` `#prompting` `#vlm`
 - [2025/05] **Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=kuoD6G0Suq)] `#communication` `#planning` `#tool-use` `#training`
 - [2025/05] **SEEA-R1: Tree-Structured Reinforcement Fine-Tuning for Self-Evolving Embodied Agents** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=dAwKePZvcN)] `#text-adventure` `#planning` `#training` `#self-improvement`
@@ -665,7 +768,6 @@
 - [2024/05] **Reflective Multi-Agent Collaboration based on Large Language Models** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=wWiAR5mqXq)] `#competition` `#planning` `#multi-agent` `#training`
 - [2024/05] **AutoManual: Constructing Instruction Manuals by LLM Agents via Interactive Environmental Learning** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=Pwl9n4zlf5)][[code](https://github.com/minghchen/automanual)] `#text-adventure` `#planning`
 - [2024/05] **Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=7Jb4NJS8Yk)] `#communication` `#planning` `#multi-agent` `#self-improvement`
-- [2024/04] **ReAct Meets ActRe: When Language Agents Enjoy Training Data Autonomy** *arXiv* [[paper](https://arxiv.org/pdf/2403.14589)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/04] **AgentKit: Flow Engineering with Graphs, not Coding** *arXiv* [[paper](https://arxiv.org/pdf/2404.11483)][[code](https://github.com/holmeswww/AgentKit)] `#crafter` `#planning`
 - [2024/03] **KnowAgent: Knowledge-Augmented Planning for LLM-Based Agents** *NAACL 2024* [[paper](https://arxiv.org/abs/2403.03101.pdf)][[code](https://github.com/zjunlp/KnowAgent)] `#text-adventure` `#planning`
 - [2024/03] **Cradle: Empowering Foundation Agents Towards General Computer Control** *ICML 2024* [[paper](https://arxiv.org/abs/2403.03186.pdf)][[code](https://github.com/BAAI-Agents/Cradle)] `#video-adventure` `#planning`
@@ -673,7 +775,6 @@
 - [2024/03] **Hierarchical Auto-Organizing System for Open-Ended Multi-Agent Navigation (HAS)** *ICLR 2024 Workshop* [[paper](https://arxiv.org/abs/2403.08282)] `#minecraft` `#planning` `#multi-agent` `#vlm`
 - [2024/03] **Embodied LLM Agents Learn to Cooperate in Organized Teams** *IEEE Transactions on Computational Social Systems 2024* [[paper](https://arxiv.org/pdf/2403.12482)] `#competition` `#planning` `#multi-agent`
 - [2024/03] **Will GPT-4 Run DOOM?** *IEEE Transactions on Games 2024* [[paper](https://arxiv.org/abs/2403.05468.pdf)][[code](https://github.com/adewynter/Doom)] `#action` `#planning` `#training`
-- [2024/03] **ReAct Meets ActRe: Autonomous Annotation of Agent Trajectories for Contrastive Self-Training** *COLM* [[paper](https://openreview.net/forum?id=0VLBwQGWpA)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/03] **StateFlow: Enhancing LLM Task-Solving through State-Driven Workflows** *COLM* [[paper](https://openreview.net/forum?id=3nTbuygoop)] `#text-adventure` `#planning` `#self-improvement`
 - [2024/03] **AgentKit: Structured LLM Reasoning with Dynamic Graphs** *COLM* [[paper](https://openreview.net/forum?id=PKfAq8N4fK)] `#crafter` `#planning`
 - [2024/02] **Empowering Large Language Model Agents through Action Learning** *COLM* [[paper](https://arxiv.org/abs/2402.15809)][[code](https://github.com/zhao-ht/LearnAct)] `#text-adventure` `#planning` `#self-improvement`
@@ -702,8 +803,11 @@
 
 ## memory
 
+- [2026/08] **LLMs Are Not Good Strategists, Yet Memory-Enhanced Agency Boosts Reasoning** *arXiv* [[paper](https://arxiv.org/abs/2608.12626)] `#competition` `#memory`
 - [2026/06] **SIRI: Self-Internalizing Reinforcement Learning with Intrinsic Skills for LLM Agent Training** *arXiv* [[paper](https://arxiv.org/abs/2606.02355)][[code](https://github.com/kirito618/SIRI)] `#text-adventure` `#memory` `#training`
 - [2026/06] **SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale** *arXiv* [[paper](https://arxiv.org/abs/2606.03056)] `#text-adventure` `#memory` `#self-improvement`
+- [2026/06] **WISE: A Long-Horizon Agent in Minecraft with Why-Which Reasoning** *arXiv* [[paper](https://arxiv.org/abs/2606.12852)] `#minecraft` `#memory`
+- [2026/06] **Poker Arena: Multi-Axis Profiling of Strategic Reasoning and Memory in LLMs** *arXiv* [[paper](https://arxiv.org/abs/2606.13815)] `#competition` `#memory`
 - [2026/05] **Belief Memory: Agent Memory Under Partial Observability** *arXiv* [[paper](https://arxiv.org/abs/2605.05583)] `#text-adventure` `#memory`
 - [2026/05] **GASim: A Graph-Accelerated Hybrid Framework for Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2605.07692)][[code](https://github.com/Jasmine0201/GASim)] `#sim-social` `#memory` `#multi-agent`
 - [2026/05] **ScioMind: Cognitively Grounded Multi-Agent Social Simulation with Anchoring-Based Belief Dynamics and Dynamic Profiles** *arXiv* [[paper](https://arxiv.org/abs/2605.13725)] `#sim-social` `#memory` `#multi-agent`
@@ -729,7 +833,6 @@
 - [2025/10] **Memory-Augmented State Machine Prompting: A Novel LLM Agent Framework for Real-Time Strategy Games** *arXiv* [[paper](https://arxiv.org/abs/2510.18395)] `#competition` `#memory`
 - [2025/10] **Alita-G: Self-Evolving Generative Agent for Agent Generation** *arXiv* [[paper](https://arxiv.org/abs/2510.23601)] `#sim-social` `#memory` `#self-improvement`
 - [2025/09] **World Model Implanting for Test-time Adaptation of Embodied Agents** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2509.03956)] `#text-adventure` `#memory` `#world-model` `#prompting`
-- [2025/09] **Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=UOzxviKVFO)] `#text-adventure` `#memory` `#training`
 - [2025/08] **Vistawise: Building Cost-effective Agent with Cross-modal Knowledge Graph for Minecraft** *EMNLP 2025* [[paper](https://arxiv.org/abs/2508.18722)] `#minecraft` `#memory` `#tool-use`
 - [2025/08] **CHBench: A Cognitive Hierarchy Benchmark for Evaluating Strategic Reasoning Capability of LLMs** *arXiv* [[paper](https://arxiv.org/abs/2508.11944)] `#memory`
 - [2025/06] **StoryBench: A Dynamic Benchmark for Evaluating Long-Term Memory with Multi Turns** *arXiv* [[paper](https://arxiv.org/abs/2506.13356)] `#text-adventure` `#memory`
@@ -749,9 +852,36 @@
 
 ## multi-agent
 
+- [2026/11] **Deterministic Narrative Gravity: Bridging Theory of Mind and Historical Simulation through ABM-LLM Architectures** *Journal of Computer Applications in Archaeology* [[paper](https://arxiv.org/abs/2611.11212)] `#sim-social` `#multi-agent`
+- [2026/11] **Bad Apples in the Kitchen: How LLM Teams Detect, Correct, and Calibrate Against Their Misaligned Members** *arXiv* [[paper](https://arxiv.org/abs/2611.22342)] `#cooperation` `#multi-agent`
+- [2026/11] **Dynamic Task Allocation with Dialogue** *arXiv* [[paper](https://arxiv.org/abs/2611.23119)] `#cooperation` `#multi-agent`
+- [2026/11] **EMIP: Embodied Multi-Party Interaction Platform** *arXiv* [[paper](https://arxiv.org/abs/2611.29333)][[code](https://github.com/AI-Humans-Lab/EMIP-Embodied-Multi-Party-Interaction-Platform)] `#minecraft` `#multi-agent`
+- [2026/10] **Playing social deduction games with reinforcement fine-tuned large language models** *arXiv* [[paper](https://arxiv.org/abs/2610.04261)] `#communication` `#multi-agent` `#training`
+- [2026/10] **When Extremists Enter LLM Societies: Investigating Extreme Behavior in Multi-Agent Systems** *arXiv* [[paper](https://arxiv.org/abs/2610.19863)] `#sim-social` `#multi-agent`
+- [2026/10] **The Butterfly Effect in LLM Social Simulations: From Architecture Sensitivity to Robustness Audits** *arXiv* [[paper](https://arxiv.org/abs/2610.28981)] `#sim-social` `#multi-agent` `#role-play`
+- [2026/10] **ToM2Vec: Continuous Theory-of-Mind Tokens for Multi-Agent Coordination** *arXiv* [[paper](https://arxiv.org/abs/2610.29934)] `#cooperation` `#multi-agent`
+- [2026/09] **MARBO: Relational Belief Grounding for LLM Agents in Social Deduction Games** *EMNLP 2026* [[paper](https://arxiv.org/abs/2609.06563)][[code](https://github.com/PleaseTakemeAway/MARBO)] `#communication` `#multi-agent`
+- [2026/09] **Mind or Message? Auditing Theory of Mind in Multi-Agent Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2609.24146)] `#sim-social` `#multi-agent`
+- [2026/09] **Theory of Scene: Breaking the Symmetry Trap in Multi-Agent LLM Coordination** *arXiv* [[paper](https://arxiv.org/abs/2609.32939)] `#cooperation` `#multi-agent` `#prompting`
+- [2026/09] **Modular Discovery of General Game-Playing Algorithms with Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2609.33115)] `#planning` `#multi-agent` `#training`
+- [2026/08] **SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction** *arXiv* [[paper](https://arxiv.org/abs/2608.01652)] `#cooperation` `#planning` `#multi-agent` `#training`
+- [2026/08] **Bayesian Partner Modelling enables Adaptive Replanning for LLM Coordination** *arXiv* [[paper](https://arxiv.org/abs/2608.18490)] `#cooperation` `#multi-agent`
+- [2026/08] **Minimal Local Simulation Foundations for LLM- and VLM-Driven Agents in 2D and 3D Environments** *arXiv* [[paper](https://arxiv.org/abs/2608.22833)] `#sim-social` `#multi-agent` `#vlm`
+- [2026/08] **Agentopia on a Consumer GPU: A Reduced-Scale Long-Horizon Port with an 8B Model** *arXiv* [[paper](https://arxiv.org/abs/2608.24215)] `#sim-social` `#multi-agent` `#role-play`
+- [2026/07] **Assessing Rule Adherence of LLM Adjudicators in Call of Cthulhu TRPG** *arXiv* [[paper](https://arxiv.org/abs/2607.02802)][[code](https://github.com/answerrtx/CoC-Seduce)] `#multi-agent`
+- [2026/07] **Mosaic: Runtime-Efficient Multi-Agent Embodied Planning** *ICML 2026* [[paper](https://arxiv.org/abs/2607.09603)] `#sim-embodied` `#planning` `#multi-agent`
+- [2026/07] **MafiaScope: Inspecting Multi-Agent Reasoning in Social Deduction Games** *arXiv* [[paper](https://arxiv.org/abs/2607.10645)][[code](https://github.com/karpovilia/mafiascope)] `#communication` `#multi-agent`
+- [2026/07] **Auditing Belief-Conditioned LLM Agents in Hidden-Information Social Deduction Games** *arXiv* [[paper](https://arxiv.org/abs/2607.10814)] `#communication` `#multi-agent`
+- [2026/07] **Even More Deception: Objective Misalignment in Mixed-Motive LLM Multi-Agent Systems** *arXiv* [[paper](https://arxiv.org/abs/2607.26120)] `#communication` `#multi-agent`
 - [2026/06] **Can LLM Agents Sustain Long-Horizon Organizational Dynamics?** *arXiv* [[paper](https://arxiv.org/abs/2606.01199)] `#sim-social` `#planning` `#multi-agent`
 - [2026/06] **Think-Before-Speak: From Internal Evaluation to Public Expression in Multi-Agent Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2606.03137)] `#sim-social` `#multi-agent`
 - [2026/06] **SMAC-Talk: A Natural Language Extension of the StarCraft Multi-Agent Challenge for Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2606.04202)] `#competition` `#multi-agent`
+- [2026/06] **Agentopia: Long-Term Life Simulation and Learning in Agent Societies** *arXiv* [[paper](https://arxiv.org/abs/2606.07513)] `#sim-social` `#multi-agent`
+- [2026/06] **Symbolic Reasoning Frameworks Trigger Memory-Mediated Ecosystem Dynamics in Multi-Agent LLM Systems** *arXiv* [[paper](https://arxiv.org/abs/2606.07552)] `#communication` `#multi-agent`
+- [2026/06] **Distilling LLM Reasoning into an Interpretable Policy Tree for Human-AI Collaboration** *EMNLP 2026* [[paper](https://arxiv.org/abs/2606.08596)] `#cooperation` `#multi-agent` `#training`
+- [2026/06] **Multi-agent Framework for Time-Sensitive Complementary Collaboration in Minecraft** *arXiv* [[paper](https://arxiv.org/abs/2606.15684)] `#minecraft` `#multi-agent`
+- [2026/06] **Triadic Werewolf: A Jester Role for Multi-Hop Theory of Mind in LLMs** *arXiv* [[paper](https://arxiv.org/abs/2606.27909)] `#communication` `#multi-agent`
+- [2026/06] **SAGA: Scene-Aware, Goal-Evolving Agents for Long-Horizon Strategy Game Planning** *arXiv* [[paper](https://arxiv.org/abs/2606.29932)][[code](https://github.com/Kazecloudk/SAGA-Scene-Aware-Goal-Evolving-Agents-for-Long-Horizon-Strategy-Game-Planning)] `#sim-other` `#planning` `#multi-agent` `#tool-use`
 - [2026/05] **GASim: A Graph-Accelerated Hybrid Framework for Social Simulation** *arXiv* [[paper](https://arxiv.org/abs/2605.07692)][[code](https://github.com/Jasmine0201/GASim)] `#sim-social` `#memory` `#multi-agent`
 - [2026/05] **ScioMind: Cognitively Grounded Multi-Agent Social Simulation with Anchoring-Based Belief Dynamics and Dynamic Profiles** *arXiv* [[paper](https://arxiv.org/abs/2605.13725)] `#sim-social` `#memory` `#multi-agent`
 - [2026/05] **GAMBIT: A Three-Mode Benchmark for Adversarial Robustness in Multi-Agent LLM Collectives** *arXiv* [[paper](https://arxiv.org/abs/2605.09027)] `#competition` `#multi-agent` `#prompting`
@@ -830,6 +960,8 @@
 
 ## world-model
 
+- [2026/11] **Measuring Model-Specific Alignment Drift in LLM-Based Opinion Dynamics** *arXiv* [[paper](https://arxiv.org/abs/2611.03980)] `#sim-social` `#world-model`
+- [2026/07] **When a Verified World Model Still Loses: Play-Adequacy vs Prediction-Accuracy in LLM-Synthesized Code World Models** *arXiv* [[paper](https://arxiv.org/abs/2607.14169)] `#competition` `#planning` `#world-model`
 - [2026/05] **PriorZero: Bridging Language Priors and World Models for Decision Making** *arXiv* [[paper](https://arxiv.org/abs/2605.12289)][[code](https://github.com/opendilab/LightZero)] `#text-adventure` `#planning` `#world-model` `#training`
 - [2026/02] **World Models for Policy Refinement in StarCraft II** *arXiv* [[paper](https://arxiv.org/abs/2602.14857)] `#competition` `#world-model` `#prompting`
 - [2026/02] **CWM: Contrastive World Models for Action Feasibility Learning in Embodied Agent Pipelines** *arXiv* [[paper](https://arxiv.org/abs/2602.22452)] `#text-adventure` `#planning` `#world-model` `#training`
@@ -851,6 +983,11 @@
 
 ## tool-use
 
+- [2026/09] **Up and Down the Abstraction Ladder: Code-Based Skills for Language Agents** *arXiv* [[paper](https://arxiv.org/abs/2609.31076)] `#action` `#tool-use` `#training`
+- [2026/08] **Hallucinations on the Board: Tool-Augmented Evaluation of LLM Chess Commentary** *arXiv* [[paper](https://arxiv.org/abs/2608.04240)] `#competition` `#tool-use`
+- [2026/08] **CEDAR: Automata as Verifiable Interfaces for Language-Guided Embodied Action** *EMNLP 2026* [[paper](https://arxiv.org/abs/2608.27797)] `#minecraft` `#tool-use`
+- [2026/07] **AutoMem: Automated Learning of Memory as a Cognitive Skill** *arXiv* [[paper](https://arxiv.org/abs/2607.01224)] `#crafter` `#tool-use`
+- [2026/06] **SAGA: Scene-Aware, Goal-Evolving Agents for Long-Horizon Strategy Game Planning** *arXiv* [[paper](https://arxiv.org/abs/2606.29932)][[code](https://github.com/Kazecloudk/SAGA-Scene-Aware-Goal-Evolving-Agents-for-Long-Horizon-Strategy-Game-Planning)] `#sim-other` `#planning` `#multi-agent` `#tool-use`
 - [2026/05] **Skill1: Unified Evolution of Skill-Augmented Agents via Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2605.06130)] `#text-adventure` `#tool-use` `#training`
 - [2026/05] **Skills on the Fly: Test-Time Adaptive Skill Synthesis for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.16986)] `#text-adventure` `#memory` `#tool-use`
 - [2026/05] **PokerSkill: LLMs Can Play Expert-Level Poker without Training or Solvers** *arXiv* [[paper](https://arxiv.org/abs/2605.30094)][[code](https://github.com/lbn187/PokerSkill)] `#competition` `#tool-use` `#prompting`
@@ -859,7 +996,6 @@
 - [2026/04] **Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2604.21896)] `#tool-use` `#training` `#self-improvement`
 - [2026/02] **SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2602.08234)][[code](https://github.com/aiming-lab/SkillRL)] `#text-adventure` `#memory` `#tool-use` `#training`
 - [2025/09] **Speculative Actions: A Lossless Framework for Faster AI Agents** *ICLR 2026 Oral* [[paper](https://openreview.net/forum?id=P0GOk5wslg)] `#competition` `#tool-use`
-- [2025/09] **Learn the Ropes, Then Trust the Wins: Self-imitation with Progressive Exploration for Agentic Reinforcement Learning** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=Kssko33Ekq)] `#text-adventure` `#tool-use` `#training`
 - [2025/08] **Vistawise: Building Cost-effective Agent with Cross-modal Knowledge Graph for Minecraft** *EMNLP 2025* [[paper](https://arxiv.org/abs/2508.18722)] `#minecraft` `#memory` `#tool-use`
 - [2025/05] **Agent-Environment Alignment via Automated Interface Generation** *arXiv* [[paper](https://arxiv.org/abs/2505.21055)][[code](https://github.com/THUNLP-MT/ALIGN)] `#text-adventure` `#tool-use`
 - [2025/05] **Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=kuoD6G0Suq)] `#communication` `#planning` `#tool-use` `#training`
@@ -874,9 +1010,24 @@
 
 ## training
 
+- [2026/12] **NetHack+: A Configurable Environment for Long-Horizon Agent Research** *arXiv* [[paper](https://arxiv.org/abs/2612.06161)] `#action` `#training`
+- [2026/11] **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent** *arXiv* [[paper](https://arxiv.org/abs/2611.18397)] `#training` `#vlm`
+- [2026/11] **Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges** *arXiv* [[paper](https://arxiv.org/abs/2611.37849)] `#training` `#vlm`
+- [2026/10] **Playing social deduction games with reinforcement fine-tuned large language models** *arXiv* [[paper](https://arxiv.org/abs/2610.04261)] `#communication` `#multi-agent` `#training`
+- [2026/10] **Recognizing Atari and Assessing Sente: Controlled Evaluation Tasks for Language-Based Go Agents** *arXiv* [[paper](https://arxiv.org/abs/2610.22953)] `#competition` `#training`
+- [2026/09] **PlayTrain: An Efficient Reinforcement Learning Framework for LLM-Generated Adaptable JavaScript Games** *arXiv* [[paper](https://arxiv.org/abs/2609.09059)] `#action` `#training` `#generation`
+- [2026/09] **Up and Down the Abstraction Ladder: Code-Based Skills for Language Agents** *arXiv* [[paper](https://arxiv.org/abs/2609.31076)] `#action` `#tool-use` `#training`
+- [2026/09] **Modular Discovery of General Game-Playing Algorithms with Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2609.33115)] `#planning` `#multi-agent` `#training`
+- [2026/08] **SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction** *arXiv* [[paper](https://arxiv.org/abs/2608.01652)] `#cooperation` `#planning` `#multi-agent` `#training`
+- [2026/08] **Training a Conditioned Video Game Agent on a VLM Annotated Dataset** *arXiv* [[paper](https://arxiv.org/abs/2608.05954)] `#training` `#vlm`
+- [2026/07] **Understanding Reasoning from Pretraining to Post-Training** *arXiv* [[paper](https://arxiv.org/abs/2607.16097)] `#competition` `#training`
+- [2026/07] **CAST: Game Solvers as Turn-Level Teachers for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2607.25308)][[code](https://github.com/Wloner0809/CAST)] `#text-adventure` `#training`
+- [2026/07] **CaM-Wolf: Causal-Aware Multimodal Agents for Social Deduction Games** *ACM MM 2026* [[paper](https://arxiv.org/abs/2607.26393)] `#communication` `#training`
 - [2026/06] **SIRI: Self-Internalizing Reinforcement Learning with Intrinsic Skills for LLM Agent Training** *arXiv* [[paper](https://arxiv.org/abs/2606.02355)][[code](https://github.com/kirito618/SIRI)] `#text-adventure` `#memory` `#training`
 - [2026/06] **Cross-Environment Neural Reranking for Sample-Efficient Action Selection in Text-Based Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.02204)] `#text-adventure` `#training`
 - [2026/06] **When Denser Credit Is Not Enough: Evidence-Calibrated Policy Optimization for Long-Horizon LLM Agent Training** *arXiv* [[paper](https://arxiv.org/abs/2606.05885)] `#text-adventure` `#training`
+- [2026/06] **Distilling LLM Reasoning into an Interpretable Policy Tree for Human-AI Collaboration** *EMNLP 2026* [[paper](https://arxiv.org/abs/2606.08596)] `#cooperation` `#multi-agent` `#training`
+- [2026/06] **From Player to Master: Enhancing Test-Time Learning of LLM Agents via Reinforcement Learning over Memory** *ICML 2026* [[paper](https://arxiv.org/abs/2606.08656)] `#competition` `#training`
 - [2026/05] **Odysseus: Scaling VLMs to 100+ Turn Decision-Making in Games via Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2605.00347)] `#action` `#training` `#vlm`
 - [2026/05] **T$^2$PO: Uncertainty-Guided Exploration Control for Stable Multi-Turn Agentic Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2605.02178)][[code](https://github.com/WillDreamer/T2PO)] `#text-adventure` `#training`
 - [2026/05] **ANO: A Principled Approach to Robust Policy Optimization** *arXiv* [[paper](https://arxiv.org/abs/2605.02320)] `#action` `#training`
@@ -933,11 +1084,7 @@
 - [2025/09] **Harnessing Uncertainty: Entropy-Modulated Policy Gradients for Long-Horizon LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2509.09265)] `#text-adventure` `#training`
 - [2025/09] **Goal-Guided Efficient Exploration via Large Language Model in Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2509.22008)] `#crafter` `#planning` `#training`
 - [2025/09] **Reward Is Enough: LLMs Are In-Context Reinforcement Learners** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=keCXNHOe4W)] `#text-adventure` `#training` `#self-improvement`
-- [2025/09] **Spinning Straw into Gold: Relabeling LLM Agent Trajectories in Hindsight for Successful Demonstrations** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=QNfmqMSR7r)] `#text-adventure` `#training`
 - [2025/09] **SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=7Yayy5fNLg)] `#competition` `#planning` `#multi-agent` `#training`
-- [2025/09] **Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=UOzxviKVFO)] `#text-adventure` `#memory` `#training`
-- [2025/09] **Learn the Ropes, Then Trust the Wins: Self-imitation with Progressive Exploration for Agentic Reinforcement Learning** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=Kssko33Ekq)] `#text-adventure` `#tool-use` `#training`
-- [2025/08] **Enhancing Vision-Language Model Training with Reinforcement Learning in Synthetic Worlds for Real-World Success** *Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems 2025* [[paper](https://arxiv.org/abs/2508.04280)] `#text-adventure` `#planning` `#training` `#vlm`
 - [2025/08] **Democratizing Diplomacy: A Harness for Evaluating Any Large Language Model on Full-Press Diplomacy** *AAAI 2025* [[paper](https://arxiv.org/abs/2508.07485)] `#communication` `#training`
 - [2025/08] **CausalPlan: Empowering Efficient LLM Multi-Agent Collaboration Through Causality-Driven Planning** *arXiv* [[paper](https://arxiv.org/abs/2508.13721)] `#cooperation` `#planning` `#multi-agent` `#training`
 - [2025/08] **Learning Game-Playing Agents with Generative Code Optimization** *arXiv* [[paper](https://arxiv.org/abs/2508.19506)] `#action` `#training` `#self-improvement`
@@ -947,7 +1094,6 @@
 - [2025/06] **Orak: A Foundational Benchmark for Training and Evaluating LLM Agents on Diverse Video Games** *arXiv* [[paper](https://arxiv.org/pdf/2506.03610)][[code](https://github.com/krafton-ai/Orak)] `#benchmark` `#training`
 - [2025/06] **UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI** *ICCV 2025* [[paper](https://arxiv.org/abs/2412.20977)][[code](https://github.com/UnrealZoo/unrealzoo-gym)] `#benchmark` `#multi-agent` `#training`
 - [2025/06] **Empowering Economic Simulation for Massively Multiplayer Online Games through Generative Agent-Based Modeling** *KDD 2025* [[paper](https://arxiv.org/abs/2506.04699)] `#sim-social` `#training`
-- [2025/06] **Enhancing Decision-Making of Large Language Models via Actor-Critic** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2506.06376)] `#text-adventure` `#training`
 - [2025/06] **Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search** *arXiv* [[paper](https://arxiv.org/abs/2506.09171)] `#text-adventure` `#planning` `#world-model` `#training`
 - [2025/06] **DipLLM: Fine-Tuning LLM for Strategic Decision-making in Diplomacy** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2506.09655)] `#communication` `#training`
 - [2025/06] **OmniReflect: Discovering Transferable Constitutions for LLM agents via Neuro-Symbolic Reflections** *arXiv* [[paper](https://arxiv.org/abs/2506.17449)] `#text-adventure` `#planning` `#training` `#self-improvement`
@@ -958,21 +1104,16 @@
 - [2025/05] **Frog Soup: Zero-Shot, In-Context, and Sample-Efficient Frogger Agents** *arXiv* [[paper](https://arxiv.org/abs/2505.03947)][[code](https://github.com/AlienKevin/frogger)] `#action` `#training`
 - [2025/05] **Enfoque Odychess: Un método dialéctico, constructivista y adaptativo para la enseñanza del ajedrez con inteligencias artificiales generativas** *arXiv* [[paper](https://arxiv.org/abs/2505.06652)] `#competition` `#training`
 - [2025/05] **Multiple Weaks Win Single Strong: Large Language Models Ensemble Weak Reinforcement Learning Agents into a Supreme One** *arXiv* [[paper](https://arxiv.org/abs/2505.15306)] `#action` `#training`
-- [2025/05] **Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2505.19761)] `#text-adventure` `#planning` `#training`
-- [2025/05] **Retrospex: Language Agent Meets Offline Reinforcement Learning Critic** *EMNLP 2025* [[paper](https://arxiv.org/abs/2505.11807)] `#text-adventure` `#training`
 - [2025/05] **SPA-RL: Reinforcing LLM Agents via Stepwise Progress Attribution** *arXiv* [[paper](https://arxiv.org/abs/2505.20732)][[code](https://github.com/WangHanLinHenry/SPA-RL-Agent)] `#text-adventure` `#training`
-- [2025/05] **Prompted Policy Search: Reinforcement Learning through Linguistic and Numerical Reasoning in LLMs** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=95plu1Mo20)] `#action` `#training`
 - [2025/05] **Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=kuoD6G0Suq)] `#communication` `#planning` `#tool-use` `#training`
 - [2025/05] **Can Large Language Models Master Complex Card Games?** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=cmN8Wbvanr)][[code](https://github.com/THUDM/LLM4CardGame)] `#competition` `#training`
 - [2025/05] **MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Cultural Learning** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=u7jtLj46i9)] `#minecraft` `#training`
 - [2025/05] **SEEA-R1: Tree-Structured Reinforcement Fine-Tuning for Self-Evolving Embodied Agents** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=dAwKePZvcN)] `#text-adventure` `#planning` `#training` `#self-improvement`
-- [2025/05] **LLM-Explorer: A Plug-in Reinforcement Learning Policy Exploration Enhancement Driven by Large Language Models** *NeurIPS 2025 spotlight* [[paper](https://openreview.net/forum?id=VA5P0rUZPx)][[code](https://github.com/tsinghua-fib-lab/LLM-Explorer)] `#action` `#training`
 - [2025/04] **Collaborating Action by Action: A Multi-agent LLM Framework for Embodied Reasoning** *arXiv* [[paper](https://arxiv.org/abs/2504.17950)][[code](https://github.com/mindcraft-bots/mindcraft)] `#minecraft` `#multi-agent` `#training`
 - [2025/04] **Better Decisions through the Right Causal World Model** *arXiv* [[paper](https://arxiv.org/abs/2504.07257)] `#action` `#planning` `#world-model` `#training`
 - [2025/04] **Enhancing Player Enjoyment with a Two-Tier DRL and LLM-Based Agent System for Fighting Games** *arXiv* [[paper](https://arxiv.org/abs/2504.07425)] `#training`
 - [2025/04] **Monte Carlo Planning with Large Language Model for Text-Based Game Agents** *ICLR 2025 Poster* [[paper](https://arxiv.org/abs/2504.16855)] `#text-adventure` `#planning` `#training`
 - [2025/04] **MF-LLM: Simulating Population Decision Dynamics via a Mean-Field Large Language Model Framework** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=m0q8NfGWnv)] `#sim-social` `#planning` `#training`
-- [2025/04] **Group-in-Group Policy Optimization for LLM Agent Training** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=QXEhBMNrCW)] `#text-adventure` `#training`
 - [2025/03] **GFlowVLM: Enhancing Multi-step Reasoning in Vision-Language Models with Generative Flow Networks** *CVPR 2025* [[paper](https://arxiv.org/abs/2503.06514)] `#text-adventure` `#planning` `#training` `#vlm`
 - [2025/03] **Society of Mind Meets Real-Time Strategy: A Hierarchical Multi-Agent Framework for Strategic Reasoning** *COLM 2025* [[paper](https://arxiv.org/abs/2508.06042)] `#competition` `#multi-agent` `#training`
 - [2025/02] **Process Reward Models for LLM Agents: Practical Framework and Directions** *arXiv* [[paper](https://arxiv.org/abs/2502.10325)][[code](https://github.com/sanjibanc/agent_prm)] `#text-adventure` `#training`
@@ -995,11 +1136,9 @@
 - [2024/07] **OmniJARVIS: Omni-Modal Open-World Agents in Minecraft** *NeurIPS 2024* [[paper](https://arxiv.org/abs/2407.00114)][[code](https://github.com/CraftJarvis/OmniJARVIS)] `#minecraft` `#training` `#vlm`
 - [2024/06] **STARLING: Self-supervised Training of Text-based Reinforcement Learning Agent with Large Language Models** *ACL 2024* [[paper](https://arxiv.org/pdf/2406.05872)][[code](https://github.com/IBM/starling-agent)] `#text-adventure` `#training`
 - [2024/05] **Towards Efficient LLM Grounding for Embodied Multi-Agent Collaboration** *ACL 2024* [[paper](https://arxiv.org/pdf/2405.14314)][[code](https://arxiv.org/pdf/2405.14314)] `#cooperation` `#planning` `#multi-agent` `#training`
-- [2024/05] **Policy Improvement using Language Feedback Models** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=FVgCwcwpJw)] `#text-adventure` `#training`
 - [2024/05] **Learning to Discuss Strategically: A Case Study on One Night Ultimate Werewolf** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=1f82rnwCbl)] `#communication` `#training`
 - [2024/05] **Reflective Multi-Agent Collaboration based on Large Language Models** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=wWiAR5mqXq)] `#competition` `#planning` `#multi-agent` `#training`
 - [2024/04] **Learning From Failure: Integrating Negative Examples When Fine-tuning Large Language Models as Agent** *arXiv* [[paper](https://arxiv.org/pdf/2402.11651)][[code](https://github.com/Reason-Wang/NAT)] `#text-adventure` `#tool-use` `#training`
-- [2024/04] **ReAct Meets ActRe: When Language Agents Enjoy Training Data Autonomy** *arXiv* [[paper](https://arxiv.org/pdf/2403.14589)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/04] **World Models with Hints of Large Language Models for Goal Achieving** *NAACL 2024* [[paper](https://arxiv.org/pdf/2406.07381)] `#crafter` `#training` `#vlm`
 - [2024/04] **Self-playing Adversarial Language Game Enhances LLM Reasoning** *NeurIPS 2024* [[paper](https://arxiv.org/pdf/2404.10642)][[code](https://arxiv.org/pdf/2404.10642)] `#communication` `#training` `#self-improvement`
 - [2024/03] **Language Guided Exploration for RL Agents in Text Environments** *NAACL 2024* [[paper](https://arxiv.org/abs/2403.03141.pdf)][[code](https://github.com/hitzkrieg/drrn-scienceworld-clone)] `#text-adventure` `#training`
@@ -1008,7 +1147,6 @@
 - [2024/03] **SOTOPIA-$\pi$: Interactive Learning of Socially Intelligent Language Agents** *ACL 2024* [[paper](https://arxiv.org/pdf/2403.08715.pdf)][[code](https://github.com/sotopia-lab/sotopia-pi)] `#sim-social` `#training`
 - [2024/03] **Will GPT-4 Run DOOM?** *IEEE Transactions on Games 2024* [[paper](https://arxiv.org/abs/2403.05468.pdf)][[code](https://github.com/adewynter/Doom)] `#action` `#planning` `#training`
 - [2024/03] **O3D: Offline Data-driven Discovery and Distillation for Sequential Decision-Making with Large Language Models** *COLM* [[paper](https://openreview.net/forum?id=bkY8zEDdH9)] `#text-adventure` `#training`
-- [2024/03] **ReAct Meets ActRe: Autonomous Annotation of Agent Trajectories for Contrastive Self-Training** *COLM* [[paper](https://openreview.net/forum?id=0VLBwQGWpA)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/02] **RL-GPT: Integrating Reinforcement Learning and Code-as-policy** *NeurIPS 2024 oral* [[paper](https://arxiv.org/abs/2402.19299.pdf)] `#minecraft` `#planning` `#tool-use` `#training`
 - [2024/02] **PokéLLMon: A Human-Parity Agent for Pokémon Battles with Large Language Models** *TOIT 2025* [[paper](https://arxiv.org/abs/2402.01118.pdf)][[code](https://github.com/git-disl/PokeLLMon)] `#competition` `#training`
 - [2024/02] **Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization** *ACL 2024* [[paper](https://arxiv.org/abs/2402.17574.pdf)][[code](https://github.com/zwq2018/Agent-Pro)] `#competition` `#training`
@@ -1037,7 +1175,12 @@
 
 ## self-improvement
 
+- [2026/11] **Coding Agents Are Zero-Shot Coordinators** *arXiv* [[paper](https://arxiv.org/abs/2611.37528)] `#cooperation` `#self-improvement` `#prompting`
+- [2026/10] **Beyond What to Say: Proactive Utterance Timing with Inner Thoughts for Werewolf Agents** *arXiv* [[paper](https://arxiv.org/abs/2610.32107)] `#communication` `#self-improvement`
+- [2026/07] **Behavioural Signatures of Risk-Sensitive Decision-Making in Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2607.10251)][[code](https://github.com/XuankunRong/AgentTexasPoker)] `#competition` `#self-improvement`
+- [2026/07] **MirrorCraft: Paired Evaluation under Hidden Rule Changes in Minecraft** *arXiv* [[paper](https://arxiv.org/abs/2607.29218)] `#minecraft` `#planning` `#self-improvement`
 - [2026/06] **SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale** *arXiv* [[paper](https://arxiv.org/abs/2606.03056)] `#text-adventure` `#memory` `#self-improvement`
+- [2026/06] **To Nuke or Not to Nuke: LLMs' (Missing) Ethical Reasoning and Actions in a High-Stakes Decision-Making Simulation** *Findings of EMNLP 2026* [[paper](https://arxiv.org/abs/2606.08310)] `#sim-other` `#self-improvement`
 - [2026/05] **Evolving-RL: End-to-End Optimization of Experience-Driven Self-Evolving Capability within Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.10663)] `#text-adventure` `#training` `#self-improvement`
 - [2026/05] **APEX: Autonomous Policy Exploration for Self-Evolving LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.21240)] `#text-adventure` `#planning` `#self-improvement`
 - [2026/05] **Ratchet: A Minimal Hygiene Recipe for Self-Evolving LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2605.22148)] `#minecraft` `#self-improvement`
@@ -1062,10 +1205,8 @@
 - [2024/09] **Better than Your Teacher: LLM Agents that learn from Privileged AI Feedback** *ICLR 2025 Poster* [[paper](https://openreview.net/forum?id=st7XqFgbAH)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/06] **Watch Every Step! LLM Agent Learning via Iterative Step-Level Process Refinement** *EMNLP 2024* [[paper](https://arxiv.org/pdf/2406.11176)][[code](https://github.com/WeiminXiong/IPR)] `#text-adventure` `#self-improvement`
 - [2024/05] **Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy** *NeurIPS 2024 poster* [[paper](https://openreview.net/forum?id=7Jb4NJS8Yk)] `#communication` `#planning` `#multi-agent` `#self-improvement`
-- [2024/04] **ReAct Meets ActRe: When Language Agents Enjoy Training Data Autonomy** *arXiv* [[paper](https://arxiv.org/pdf/2403.14589)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/04] **Self-playing Adversarial Language Game Enhances LLM Reasoning** *NeurIPS 2024* [[paper](https://arxiv.org/pdf/2404.10642)][[code](https://arxiv.org/pdf/2404.10642)] `#communication` `#training` `#self-improvement`
 - [2024/03] **Trial and Error: Exploration-Based Trajectory Optimization for LLM Agents** *ACL 2024* [[paper](https://arxiv.org/pdf/2403.02502)][[code](https://github.com/Yifan-Song793/ETO)] `#text-adventure` `#training` `#self-improvement`
-- [2024/03] **ReAct Meets ActRe: Autonomous Annotation of Agent Trajectories for Contrastive Self-Training** *COLM* [[paper](https://openreview.net/forum?id=0VLBwQGWpA)] `#text-adventure` `#planning` `#training` `#self-improvement`
 - [2024/03] **StateFlow: Enhancing LLM Task-Solving through State-Driven Workflows** *COLM* [[paper](https://openreview.net/forum?id=3nTbuygoop)] `#text-adventure` `#planning` `#self-improvement`
 - [2024/02] **Soft Self-Consistency Improves Language Model Agents** *arXiv* [[paper](https://arxiv.org/abs/2402.13212.pdf)][[code](https://github.com/HanNight/soft_self_consistency)] `#text-adventure` `#self-improvement`
 - [2024/02] **Empowering Large Language Model Agents through Action Learning** *COLM* [[paper](https://arxiv.org/abs/2402.15809)][[code](https://github.com/zhao-ht/LearnAct)] `#text-adventure` `#planning` `#self-improvement`
@@ -1074,6 +1215,11 @@
 
 ## prompting
 
+- [2026/11] **Zero-Shot Coordination among LLM Agents** *NeurIPS 2026* [[paper](https://arxiv.org/abs/2611.06409)][[code](https://github.com/ahayler/zsc-llm-agents)] `#cooperation` `#prompting`
+- [2026/11] **Search-Tree-Grounded Explanations for Chess** *arXiv* [[paper](https://arxiv.org/abs/2611.36459)] `#competition` `#prompting`
+- [2026/11] **Coding Agents Are Zero-Shot Coordinators** *arXiv* [[paper](https://arxiv.org/abs/2611.37528)] `#cooperation` `#self-improvement` `#prompting`
+- [2026/09] **Abstraction Agent** *EMNLP 2026* [[paper](https://arxiv.org/abs/2609.04303)][[code](https://github.com/lbn187/AbstractionAgent)] `#competition` `#prompting`
+- [2026/09] **Theory of Scene: Breaking the Symmetry Trap in Multi-Agent LLM Coordination** *arXiv* [[paper](https://arxiv.org/abs/2609.32939)] `#cooperation` `#multi-agent` `#prompting`
 - [2026/05] **GAMBIT: A Three-Mode Benchmark for Adversarial Robustness in Multi-Agent LLM Collectives** *arXiv* [[paper](https://arxiv.org/abs/2605.09027)] `#competition` `#multi-agent` `#prompting`
 - [2026/05] **PokerSkill: LLMs Can Play Expert-Level Poker without Training or Solvers** *arXiv* [[paper](https://arxiv.org/abs/2605.30094)][[code](https://github.com/lbn187/PokerSkill)] `#competition` `#tool-use` `#prompting`
 - [2026/04] **DORA Explorer: Improving the Exploration Ability of LLMs Without Training** *arXiv* [[paper](https://arxiv.org/abs/2604.17244)] `#text-adventure` `#planning` `#prompting`
@@ -1105,6 +1251,11 @@
 
 ## role-play
 
+- [2026/10] **From Caricature to Collective Artifact: How Persona Construction Drives Polarization in Generative Social Simulations** *arXiv* [[paper](https://arxiv.org/abs/2610.16498)] `#sim-social` `#role-play`
+- [2026/10] **The Butterfly Effect in LLM Social Simulations: From Architecture Sensitivity to Robustness Audits** *arXiv* [[paper](https://arxiv.org/abs/2610.28981)] `#sim-social` `#multi-agent` `#role-play`
+- [2026/08] **Agentopia on a Consumer GPU: A Reduced-Scale Long-Horizon Port with an 8B Model** *arXiv* [[paper](https://arxiv.org/abs/2608.24215)] `#sim-social` `#multi-agent` `#role-play`
+- [2026/07] **Can Agents Deceive? Evaluating Reasoning and Deception in ParliamentBench using a Social Deduction Game** *arXiv* [[paper](https://arxiv.org/abs/2607.28146)] `#communication` `#role-play`
+- [2026/06] **Orchestrated Reality: From Role-Play to Living, Playable Game Worlds -- LLM-Driven World Simulation as a Parameterized-Action POMDP** *arXiv* [[paper](https://arxiv.org/abs/2606.16014)] `#role-play` `#generation`
 - [2026/05] **PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies** *arXiv* [[paper](https://arxiv.org/abs/2605.19351)] `#sim-social` `#role-play`
 - [2026/04] **Restoring Heterogeneity in LLM-based Social Simulation: An Audience Segmentation Approach** *arXiv* [[paper](https://arxiv.org/abs/2604.06663)] `#sim-social` `#role-play`
 - [2026/03] **Enhancing Consistency of Werewolf AI through Dialogue Summarization and Persona Information** *arXiv* [[paper](https://arxiv.org/abs/2603.07111)] `#communication` `#role-play`
@@ -1117,6 +1268,13 @@
 
 ## vlm
 
+- [2026/11] **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent** *arXiv* [[paper](https://arxiv.org/abs/2611.18397)] `#training` `#vlm`
+- [2026/11] **Can Vision-Language Models Synthesize Executable Game-Playing Programs?** *arXiv* [[paper](https://arxiv.org/abs/2611.27741)] `#benchmark` `#vlm`
+- [2026/11] **Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges** *arXiv* [[paper](https://arxiv.org/abs/2611.37849)] `#training` `#vlm`
+- [2026/10] **DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination** *arXiv* [[paper](https://arxiv.org/abs/2610.31511)] `#cooperation` `#planning` `#vlm`
+- [2026/08] **Training a Conditioned Video Game Agent on a VLM Annotated Dataset** *arXiv* [[paper](https://arxiv.org/abs/2608.05954)] `#training` `#vlm`
+- [2026/08] **Minimal Local Simulation Foundations for LLM- and VLM-Driven Agents in 2D and 3D Environments** *arXiv* [[paper](https://arxiv.org/abs/2608.22833)] `#sim-social` `#multi-agent` `#vlm`
+- [2026/06] **The Latent Bridge: A Continuous Slow-Fast Channel for Real-Time Game Agents** *arXiv* [[paper](https://arxiv.org/abs/2606.24470)] `#action` `#planning` `#vlm`
 - [2026/05] **Odysseus: Scaling VLMs to 100+ Turn Decision-Making in Games via Reinforcement Learning** *arXiv* [[paper](https://arxiv.org/abs/2605.00347)] `#action` `#training` `#vlm`
 - [2026/05] **PRISM: Perception Reasoning Interleaved for Sequential Decision Making** *arXiv* [[paper](https://arxiv.org/abs/2605.05407)] `#text-adventure` `#vlm`
 - [2026/05] **Brain alignment of reasoning and action representations from vision-language and action models during naturalistic gameplay** *arXiv* [[paper](https://arxiv.org/abs/2605.19352)] `#action` `#planning` `#training` `#vlm`
@@ -1132,7 +1290,6 @@
 - [2025/10] **Multimodal Safety Evaluation in Generative Agent Social Simulations** *arXiv* [[paper](https://arxiv.org/abs/2510.07709)] `#sim-social` `#planning` `#vlm`
 - [2025/09] **Exploration with Foundation Models: Capabilities, Limitations, and Hybrid Approaches** *arXiv* [[paper](https://arxiv.org/abs/2509.19924)] `#action` `#training` `#vlm`
 - [2025/09] **Natural Language PDDL (NL-PDDL) for Open-world Goal-oriented Commonsense Regression Planning in Embodied AI** *ICLR 2026 Poster* [[paper](https://openreview.net/forum?id=kWCNhRdcDI)] `#text-adventure` `#planning` `#vlm`
-- [2025/08] **Enhancing Vision-Language Model Training with Reinforcement Learning in Synthetic Worlds for Real-World Success** *Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems 2025* [[paper](https://arxiv.org/abs/2508.04280)] `#text-adventure` `#planning` `#training` `#vlm`
 - [2025/07] **VoyagerVision: Investigating the Role of Multi-modal Information for Open-ended Learning Systems** *arXiv* [[paper](https://arxiv.org/abs/2507.00079)] `#minecraft` `#vlm`
 - [2025/06] **GuessBench: Sensemaking Multimodal Creativity in the Wild** *arXiv* [[paper](https://arxiv.org/abs/2506.00814)] `#minecraft` `#training` `#vlm`
 - [2025/05] **Don’t Just Follow MLLM Plans: Robust and Efficient Planning for Open-World Agents** *arXiv* [[paper](https://arxiv.org/abs/2505.24157)] `#minecraft` `#planning` `#vlm`
@@ -1157,6 +1314,10 @@
 
 ## generation
 
+- [2026/10] **CriticaLLM: Using LLMs as Autonomous Game Master for Tabletop Role-Playing Games** *arXiv* [[paper](https://arxiv.org/abs/2610.21525)] `#generation`
+- [2026/09] **PlayTrain: An Efficient Reinforcement Learning Framework for LLM-Generated Adaptable JavaScript Games** *arXiv* [[paper](https://arxiv.org/abs/2609.09059)] `#action` `#training` `#generation`
+- [2026/06] **IVIE: A Neuro-symbolic Approach to Incremental and Validated Generation of Interactive Fiction Worlds** *ICCC 2026* [[paper](https://arxiv.org/abs/2606.13348)] `#text-adventure` `#generation`
+- [2026/06] **Orchestrated Reality: From Role-Play to Living, Playable Game Worlds -- LLM-Driven World Simulation as a Parameterized-Action POMDP** *arXiv* [[paper](https://arxiv.org/abs/2606.16014)] `#role-play` `#generation`
 - [2026/04] **From World-Gen to Quest-Line: A Dependency-Driven Prompt Pipeline for Coherent RPG Generation** *arXiv* [[paper](https://arxiv.org/abs/2604.25482)] `#planning` `#generation`
 - [2026/01] **SNAP: A Plan-Driven Framework for Controllable Interactive Narrative Generation** *arXiv* [[paper](https://arxiv.org/abs/2601.11529)] `#planning` `#generation`
 - [2025/12] **Robust Agents in Open-Ended Worlds** *arXiv* [[paper](https://arxiv.org/abs/2512.08139)] `#action` `#multi-agent` `#training` `#generation`
