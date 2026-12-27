@@ -32,16 +32,16 @@
 - [`#action` (31)](#action)
 - [`#video-adventure` (3)](#video-adventure)
 - [`#benchmark` (9)](#benchmark)
-- [`#other` (33)](#other)
+- [`#other` (34)](#other)
 
 ## Browse by Mechanism
 
-- [`#planning` (154)](#planning)
+- [`#planning` (155)](#planning)
 - [`#memory` (46)](#memory)
 - [`#multi-agent` (105)](#multi-agent)
 - [`#world-model` (20)](#world-model)
 - [`#tool-use` (24)](#tool-use)
-- [`#training` (163)](#training)
+- [`#training` (164)](#training)
 - [`#self-improvement` (37)](#self-improvement)
 - [`#prompting` (34)](#prompting)
 - [`#role-play` (14)](#role-play)
@@ -623,6 +623,7 @@
 - [2026/04] **Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models** *arXiv* [[paper](https://arxiv.org/abs/2604.21896)] `#tool-use` `#training` `#self-improvement`
 - [2026/04] **From World-Gen to Quest-Line: A Dependency-Driven Prompt Pipeline for Coherent RPG Generation** *arXiv* [[paper](https://arxiv.org/abs/2604.25482)] `#planning` `#generation`
 - [2026/03] **Sensi: Learn One Thing at a Time -- Curriculum-Based Test-Time Learning for LLM Game Agents** *arXiv* [[paper](https://arxiv.org/abs/2603.17683)]
+- [2026/02] **ProAct: Agentic Lookahead in Interactive Environments** *ECCV 2026* [[paper](https://arxiv.org/abs/2602.05327)][[code](https://github.com/GreatX3/ProAct)] `#planning` `#training`
 - [2026/02] **VLM-Guided Experience Replay** *arXiv* [[paper](https://arxiv.org/abs/2602.01915)] `#planning` `#training` `#vlm`
 - [2026/01] **SNAP: A Plan-Driven Framework for Controllable Interactive Narrative Generation** *arXiv* [[paper](https://arxiv.org/abs/2601.11529)] `#planning` `#generation`
 - [2025/10] **ROBOPSY PL[AI]: Using Role-Play to Investigate how LLMs Present Collective Memory** *arXiv* [[paper](https://arxiv.org/abs/2510.09874)] `#role-play`
@@ -684,6 +685,7 @@
 - [2026/03] **GTO Wizard Benchmark** *arXiv* [[paper](https://arxiv.org/abs/2603.23660)] `#competition` `#planning` `#multi-agent` `#prompting`
 - [2026/03] **Reward Prediction with Factorized World States** *arXiv* [[paper](https://arxiv.org/abs/2603.09400)] `#text-adventure` `#planning` `#prompting`
 - [2026/03] **Self-Evolving Multi-Agent Framework for Efficient Decision Making in Real-Time Strategy Scenarios** *arXiv* [[paper](https://arxiv.org/abs/2603.23875)] `#competition` `#planning` `#memory` `#multi-agent`
+- [2026/02] **ProAct: Agentic Lookahead in Interactive Environments** *ECCV 2026* [[paper](https://arxiv.org/abs/2602.05327)][[code](https://github.com/GreatX3/ProAct)] `#planning` `#training`
 - [2026/02] **VLM-Guided Experience Replay** *arXiv* [[paper](https://arxiv.org/abs/2602.01915)] `#planning` `#training` `#vlm`
 - [2026/02] **Active Epistemic Control for Query-Efficient Verified Planning** *arXiv* [[paper](https://arxiv.org/abs/2602.03974)] `#text-adventure` `#planning`
 - [2026/02] **AIvilization v0: Toward Large-Scale Artificial Social Simulation with a Unified Agent Architecture and Adaptive Agent Profiles** *arXiv* [[paper](https://arxiv.org/abs/2602.10429)] `#sim-social` `#planning`
@@ -1065,6 +1067,7 @@
 - [2026/03] **PolicySim: An LLM-Based Agent Social Simulation Sandbox for Proactive Policy Optimization** *WWW 2026* [[paper](https://arxiv.org/abs/2603.19649)] `#sim-social` `#training`
 - [2026/03] **Grounded Chess Reasoning in Language Models via Master Distillation** *arXiv* [[paper](https://arxiv.org/abs/2603.20510)] `#competition` `#planning` `#training`
 - [2026/03] **RetroAgent: From Solving to Evolving via Retrospective Dual Intrinsic Feedback** *arXiv* [[paper](https://arxiv.org/abs/2603.08561)] `#text-adventure` `#memory` `#training` `#self-improvement`
+- [2026/02] **ProAct: Agentic Lookahead in Interactive Environments** *ECCV 2026* [[paper](https://arxiv.org/abs/2602.05327)][[code](https://github.com/GreatX3/ProAct)] `#planning` `#training`
 - [2026/02] **VLM-Guided Experience Replay** *arXiv* [[paper](https://arxiv.org/abs/2602.01915)] `#planning` `#training` `#vlm`
 - [2026/02] **Implicit Strategic Optimization: Rethinking Long-Horizon Decision-Making in Adversarial Poker Environments** *arXiv* [[paper](https://arxiv.org/abs/2602.08041)] `#action` `#training`
 - [2026/02] **Think Fast and Slow: Step-Level Cognitive Depth Adaptation for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2602.12662)] `#text-adventure` `#planning` `#training`
