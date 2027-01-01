@@ -22,7 +22,7 @@
 
 - [`#minecraft` (69)](#minecraft)
 - [`#text-adventure` (126)](#text-adventure)
-- [`#communication` (66)](#communication)
+- [`#communication` (67)](#communication)
 - [`#competition` (74)](#competition)
 - [`#cooperation` (26)](#cooperation)
 - [`#sim-social` (75)](#sim-social)
@@ -31,7 +31,7 @@
 - [`#crafter` (15)](#crafter)
 - [`#action` (31)](#action)
 - [`#video-adventure` (3)](#video-adventure)
-- [`#benchmark` (9)](#benchmark)
+- [`#benchmark` (10)](#benchmark)
 - [`#other` (33)](#other)
 
 ## Browse by Mechanism
@@ -296,6 +296,7 @@
 - [2025/06] **WereWolf-Plus: An Update of Werewolf Game setting Based on DSGBench** *arXiv* [[paper](https://arxiv.org/abs/2506.12841)][[code](https://github.com/MinstrelsyXia/WereWolfPlus)] `#communication` `#multi-agent`
 - [2025/06] **DipLLM: Fine-Tuning LLM for Strategic Decision-making in Diplomacy** *ICML 2025 poster* [[paper](https://arxiv.org/abs/2506.09655)] `#communication` `#training`
 - [2025/05] **Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=kuoD6G0Suq)] `#communication` `#planning` `#tool-use` `#training`
+- [2025/05] **SocialMaze: A Benchmark for Evaluating and Enhancing Social Reasoning in Large Language Models in Complex Social Environments** *EMNLP 2026 Findings* [[paper](https://arxiv.org/abs/2505.23713)][[code](https://github.com/xzx34/SocialMaze)] `#benchmark` `#communication`
 - [2025/01] **DVM: Towards Controllable LLM Agents in Social Deduction Games** *IEEE International Conference on Acoustics, Speech, and Signal Processing 2025* [[paper](https://arxiv.org/abs/2501.06695)] `#communication` `#training`
 - [2024/12] **Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy** *NeurIPS 2024* [[paper](https://openreview.net/pdf?id=7Jb4NJS8Yk)][[code](https://sites.google.com/view/richelieu-diplomacy)] `#communication` `#self-improvement`
 - [2024/09] **Strategist: Self-improvement of LLM Decision Making via Bi-Level Tree Search** *ICLR 2025 Poster* [[paper](https://openreview.net/forum?id=gfI9v7AbFg)] `#communication` `#planning` `#multi-agent` `#training`
@@ -603,6 +604,7 @@
 - [2025/06] **UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI** *ICCV 2025* [[paper](https://arxiv.org/abs/2412.20977)][[code](https://github.com/UnrealZoo/unrealzoo-gym)] `#benchmark` `#multi-agent` `#training`
 - [2025/05] **lmgame-Bench: How Good are LLMs at Playing Games?."** *ICLR 2026 Poster* [[paper](https://arxiv.org/pdf/2505.15146)][[code](https://github.com/lmgame-org/GamingAgent/tree/main/lmgame-bench)] `#benchmark` `#planning` `#training`
 - [2025/05] **Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark** *arXiv* [[paper](https://arxiv.org/pdf/2505.17512)][[code](https://ck-arena.site/)] `#benchmark` `#multi-agent`
+- [2025/05] **SocialMaze: A Benchmark for Evaluating and Enhancing Social Reasoning in Large Language Models in Complex Social Environments** *EMNLP 2026 Findings* [[paper](https://arxiv.org/abs/2505.23713)][[code](https://github.com/xzx34/SocialMaze)] `#benchmark` `#communication`
 
 ## other
 
